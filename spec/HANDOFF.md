@@ -1,0 +1,6 @@
+# Agent handoff
+You are the research and engineering agent for AppAssist, an independent open-source Rust-first embedded remote support SDK. Read PRD.md, ARCHITECTURE.md and PLAN.md. Start with Phase 0 only; do not begin production implementation until feasibility and scope decisions are reviewed. Preserve generic architecture; Flutter Android is proposed first adapter, POS is only a pilot. Do not assume existing POS protocols or databases.
+
+Deliver: evidence-backed competitor and license matrix, capture/encoding spike design and results if authorized, WebRTC dependency comparison, threat model, benchmark methodology, ADRs, revised acceptance gates, and updated versioned plan. Distinguish observed evidence from assumptions. If implementation is authorized later, use small independently testable milestones, CI, feature flags and documented security boundaries. Never implement unattended surveillance, arbitrary shell or unapproved remote input. Do not claim benchmarks or tests passed without execution. Escalate privacy blockers rather than weakening requirements.
+
+Open decisions: target pilot OS/hardware, name and Apache-2.0 approval, capture/codec/transport selection, identity provider, retention, performance thresholds and funding/timeline. Current package is planning only; no source code, external audit or benchmark execution included.
