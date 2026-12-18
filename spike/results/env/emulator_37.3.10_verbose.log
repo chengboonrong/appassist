@@ -1,0 +1,683 @@
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+DEBUG   | Current emulator version 37.3.10 is the same as the required version 37.3.10.
+INFO         | Found AVD name 'appassist_spike'
+INFO         | Found AVD target architecture: arm64
+INFO         | argv[0]: '/Users/chrischeng/Library/Android/sdk/emulator/emulator'; program directory: '/Users/chrischeng/Library/Android/sdk/emulator'
+INFO         | Found systemPath /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a/
+DEBUG   | Found target API sdkVersion minor: 1
+
+DEBUG   | autoconfig: -skin 1080x2400
+DEBUG   | autoconfig: -skindir (null)
+DEBUG   | init, loading /Users/chrischeng/Library/Android/sdk/emulator/lib/advancedFeatures.ini
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: GLPipeChecksum = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceANGLE = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceSwiftshader = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: HYPERV = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: HVF = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: KVM = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: FastSnapshotV1 = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ScreenRecording = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VirtualScene = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VideoPlayback = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: GenericSnapshotsUI = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: WindowsOnDemandSnapshotLoad = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: WindowsHypervisorPlatform = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: LocationUiV2 = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: SnapshotAdb = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: QuickbootFileBacked = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: OnDemandSnapshotLoad = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: Vulkan = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: IpDisconnectOnLoad = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: HasSharedSlotsHostMemoryAllocator = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: CarVHalTable = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanSnapshots = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: DynamicMediaProfile = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: CarVhalReplay = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: NoDelayCloseColorBuffer = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: NoDeviceFrame = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VirtioGpuNativeSync = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanShaderFloat16Int8 = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: CarRotary = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: TvRemote = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: GuestUsesAngle = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VirtioGpuFenceContexts = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: AsyncComposeSupport = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanAstcLdrEmulation = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanYcbcrEmulation = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: NetsimWebUi = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: NetsimCliUi = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: WiFiPacketStream = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanAllocateDeviceMemoryOnly = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanAllocateHostMemory = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: QtRawKeyboardInput = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: BypassVulkanDeviceFeatureOverrides = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanDebugUtils = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanCommandBufferCheckpoints = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanVirtualQueue = on
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanRobustness = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceLavapipe = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceLavapipeForSoftwareRendering = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceGpuHost = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceGpuSoftware = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: NetsimX = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanProtectedMemoryEmulation = off
+DEBUG   | FeatureControl::initHostFeatureAndParseDefault: VulkanUseDedicatedAhbMemoryType = on
+INFO         | Guest usage of host flag 'VulkanVirtualQueue' will be ignored.
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GrallocSync = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GrallocSync (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: EncryptUserData = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: EncryptUserData (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: IntelPerformanceMonitoringUnit = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: IntelPerformanceMonitoringUnit (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLAsyncSwap = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLAsyncSwap (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLDMA = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLDMA (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLDMA2 = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLDirectMem = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLDirectMem (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLESDynamicVersion = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GLESDynamicVersion (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Wifi = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: PlayStoreImage = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: PlayStoreImage (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: LogcatPipe = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: LogcatPipe (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: SystemAsRoot = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: KernelDeviceTreeBlobSupport = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DynamicPartition = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DynamicPartition (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: RefCountPipe = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: RefCountPipe (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HostComposition = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HostComposition (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: WifiConfigurable = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioInput = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioInput (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: MultiDisplay = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: MultiDisplay (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanNullOptionalStrings = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanNullOptionalStrings (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: YUV420888toNV21 = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: YUVCache = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: YUVCache (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: KeycodeForwarding = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanIgnoredHandles = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanIgnoredHandles (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioGpuNext = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Mac80211hwsimUserspaceManaged = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Mac80211hwsimUserspaceManaged (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HardwareDecoder = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HardwareDecoder (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioWifi = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioWifi (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: ModemSimulator = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: ModemSimulator (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioMouse = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtconsoleLogcat = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtconsoleLogcat (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioVsockPipe = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioVsockPipe (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanQueueSubmitWithCommands = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanQueueSubmitWithCommands (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanBatchedDescriptorSetUpdate = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VulkanBatchedDescriptorSetUpdate (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Minigbm = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GnssGrpcV1 = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AndroidbootProps = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AndroidbootProps2 = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AndroidbootProps2 (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceSkinOverlay = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceSkinOverlay (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: BluetoothEmulation (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceStateOnBoot = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceStateOnBoot (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HWCMultiConfigs = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: HWCMultiConfigs (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioSndCard = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioSndCard (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioTablet = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VsockSnapshotLoadFixed_b231345789 = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DownloadableSnapshot = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: SupportPixelFold = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: SupportPixelFold (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceKeyboardHasAssistKey = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DeviceKeyboardHasAssistKey (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Uwb = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Uwb (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: GuestAngle = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AndroidVirtualizationFramework = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AndroidVirtualizationFramework (guest) = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: XrModeUI = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: VirtioDualModeMouse = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: DualModeMouseDisplayHostCursor = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: AllAppsForHomeTray = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: MicrophoneToggleUI = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: QemuCameraSensorOrientation = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: XrDimming = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: XrHandAndEyePointers = on
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Nfc = off
+DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: XrStatusLed = on
+DEBUG   | FeatureControl::setIfNotOverridenOrGuestDisabled: GLESDynamicVersion is changed to enabled
+DEBUG   | Server flags enabled GLESDynamicVersion
+DEBUG   | autoconfig: -kernel /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
+DEBUG   | Target arch = 'arm64'
+DEBUG   | Auto-detect: Kernel image requires new device naming scheme.
+DEBUG   | Auto-detect: Kernel does support YAFFS2 partitions.
+DEBUG   | autoconfig: -ramdisk /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
+DEBUG   | Using initial system image: /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
+DEBUG   | Using initial vendor image: /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
+DEBUG   | autoconfig: -data /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
+DEBUG   | autoconfig: -initdata (null)
+DEBUG   | autoconfig: -cache /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img
+DEBUG   | Physical RAM size: 4096MB
+DEBUG   | VM heap size 228MB is below hardware specified minimum of 576MB,setting it to that value
+DEBUG   | System image is read only
+DEBUG   | Ignore IPv6 link local address: fe80::1
+DEBUG   | Found 1 DNS servers:
+DEBUG   | 	192.168.100.1
+INFO         | Guest GLES Driver: Auto (ext controls)
+DEBUG   | emuglConfig_init: gpu_mode_requested: auto, no_window: 1
+
+DEBUG   | Crash dump message: 'emuglConfig_init: gpu_mode_requested: auto, no_window: 1'
+INFO         | emuglConfig_init: vulkan_mode_selected:lavapipe gles_mode_selected:swangle
+DEBUG   | setCurrentRenderer: swangle lavapipe gles:Angle Indirect vulkan:Lavapipe
+DEBUG   | emuglConfig_init: GPU emulation enabled using Vulkan:'lavapipe' GLES:'swangle' modes
+
+DEBUG   | Crash dump message: 'emuglConfig_init: GPU emulation enabled using Vulkan:'lavapipe' GLES:'swangle' modes'
+DEBUG   | Crash dump message: 'Deciding if GLDirectMem/Vulkan should be enabled. Selected GLES renderer: Angle Indirect Selected Vulkan renderer: Lavapipe API level: 3 '
+DEBUG   | Crash dump message: 'Host GPU selected, not enabling Vulkan because API level is < 29.'
+DEBUG   | GPU emulation enabled using Vulkan:'lavapipe' GLES:'swangle' modes
+DEBUG   | Adding to the library search path: /Users/chrischeng/Library/Android/sdk/emulator/lib64/gles_angle
+
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `appassist_spike` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `appassist_spike` are met
+DEBUG   | Starting hostapd main loop.
+DEBUG   | found magic skin width=1080 height=2400 bpp=16
+
+DEBUG   | FeatureControl::setIfNotOverriden: QuickbootFileBacked is changed to disabled
+DEBUG   | Requested console port 5566: Inferring adb port 5567.
+DEBUG   | CPU Acceleration: working
+DEBUG   | CPU Acceleration status: Hypervisor.Framework OS X Version 27.3
+DEBUG   | handleCpuAcceleration: feature check for hvf
+WARNING      | hvf is not enabled on this aarch64 host.
+DEBUG   | FeatureControl::setIfNotOverriden: HasSharedSlotsHostMemoryAllocator is changed to disabled
+DEBUG   | Uwb requested by user
+DEBUG   | Bluetooth requested by guest
+DEBUG   | started modem simulator host server at port: 53782
+DEBUG   |  no root specified: 
+DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Found: 2 adb executables
+DEBUG   | Adb: /Users/chrischeng/Library/Android/sdk/platform-tools/adb
+DEBUG   | Adb: /Users/chrischeng/Library/Android/sdk/platform-tools/adb
+DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | emulator_window_framebuffer_create: 1080x2400
+
+INFO         | Storing crashdata in: /tmp/android-chrischeng/emu-crash-37.3.10.db, detection is enabled for process: 14119
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | 
+DEBUG   | gfxstreamFeature:GlPipeChecksum = 1
+DEBUG   | gfxstreamFeature:Vulkan = 0
+DEBUG   | gfxstreamFeature:HasSharedSlotsHostMemoryAllocator = 0
+DEBUG   | gfxstreamFeature:VulkanSnapshots = 0
+DEBUG   | gfxstreamFeature:NoDelayCloseColorBuffer = 0
+DEBUG   | gfxstreamFeature:VirtioGpuNativeSync = 0
+DEBUG   | gfxstreamFeature:VulkanShaderFloat16Int8 = 1
+DEBUG   | gfxstreamFeature:NativeTextureDecompression = 0
+DEBUG   | gfxstreamFeature:VulkanNativeSwapchain = 0
+DEBUG   | gfxstreamFeature:VirtioGpuFenceContexts = 0
+DEBUG   | gfxstreamFeature:AsyncComposeSupport = 0
+DEBUG   | gfxstreamFeature:ExternalBlob = 0
+DEBUG   | gfxstreamFeature:SystemBlob = 0
+DEBUG   | gfxstreamFeature:GrallocSync = 0
+DEBUG   | gfxstreamFeature:GlAsyncSwap = 1
+DEBUG   | gfxstreamFeature:GlDma = 1
+DEBUG   | gfxstreamFeature:GlDma2 = 0
+DEBUG   | gfxstreamFeature:GlDirectMem = 0
+DEBUG   | gfxstreamFeature:GlesDynamicVersion = 1
+DEBUG   | gfxstreamFeature:RefCountPipe = 1
+DEBUG   | gfxstreamFeature:HostComposition = 1
+DEBUG   | gfxstreamFeature:VulkanNullOptionalStrings = 1
+DEBUG   | gfxstreamFeature:Yuv420888ToNv21 = 0
+DEBUG   | gfxstreamFeature:YuvCache = 1
+DEBUG   | gfxstreamFeature:VulkanIgnoredHandles = 1
+DEBUG   | gfxstreamFeature:VirtioGpuNext = 0
+DEBUG   | gfxstreamFeature:VulkanQueueSubmitWithCommands = 1
+DEBUG   | gfxstreamFeature:VulkanBatchedDescriptorSetUpdate = 0
+DEBUG   | gfxstreamFeature:Minigbm = 0
+DEBUG   | gfxstreamFeature:HwcMultiConfigs = 1
+DEBUG   | gfxstreamFeature:VulkanAllocateDeviceMemoryOnly = 0
+DEBUG   | gfxstreamFeature:VulkanAllocateHostMemory = 0
+DEBUG   | gfxstreamFeature:GuestVulkanOnly = 0
+DEBUG   | gfxstreamFeature:BypassVulkanDeviceFeatureOverrides = 0
+DEBUG   | gfxstreamFeature:VulkanDebugUtils = 0
+DEBUG   | gfxstreamFeature:VulkanCommandBufferCheckpoints = 0
+DEBUG   | gfxstreamFeature:VulkanVirtualQueue = 1
+DEBUG   | gfxstreamFeature:VulkanRobustness = 0
+DEBUG   | gfxstreamFeature:VulkanProtectedMemoryEmulation = 0
+DEBUG   | gfxstreamFeature:VulkanUseDedicatedAhbMemoryType = 1
+DEBUG   | RenderWindow: CMD_INITIALIZE w=1080 h=2400
+DEBUG   | FrameBuffer::initialize()
+DEBUG   | Creating Framebuffer: 1080x2400, useSubWindow=1
+DEBUG   | create display 0
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 2400 dpi 0
+VERBOSE | SharedLibrary::open for [libGLESv2.dylib]: not found in map, open for the first time
+VERBOSE | SharedLibrary::open for [libGLESv2.dylib] (posix): begin
+VERBOSE | SharedLibrary::open for [libGLESv2.dylib] (posix,darwin): call dlopen
+VERBOSE | SharedLibrary::open succeeded for [libGLESv2.dylib].
+VERBOSE | SharedLibrary::open for [libEGL.dylib]: not found in map, open for the first time
+VERBOSE | SharedLibrary::open for [libEGL.dylib] (posix): begin
+VERBOSE | SharedLibrary::open for [libEGL.dylib] (posix,darwin): call dlopen
+VERBOSE | SharedLibrary::open succeeded for [libEGL.dylib].
+VERBOSE | EglOsEglDisplay: client exts: [EGL_ANGLE_surface_orientation EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_EXT_image_gl_colorspace EGL_KHR_gl_colorspace EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_fence_sync EGL_KHR_wait_sync EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_KHR_swap_buffers_with_damage EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_IMG_context_priority EGL_KHR_create_context_no_error EGL_KHR_reusable_sync EGL_EXT_buffer_age EGL_KHR_mutable_render_buffer EGL_ANGLE_create_surface_swap_interval EGL_ANGLE_vulkan_image ]
+DEBUG   | call eglInitialize
+VERBOSE | queryConfigs: num configs: 16
+INFO         | queryConfigs: Host EGL config 0x76af25d600 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25db40 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d980 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d6e0 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25dc20 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25da60 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d8a0 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25cf00 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d440 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d280 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25cfe0 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d520 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d360 was not added
+INFO         | queryConfigs: Host EGL config 0x76af25d1a0 was not added
+DEBUG   | vk icd software rendering, disable interop
+DEBUG   | glvk interop final: 0
+DEBUG   | Performing composition using CompositorGl.
+INFO         | Graphics Adapter Vendor Google (Google Inc. (Google))
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0))
+INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_draw_buffers_indexed GL_EXT_clip_cull_distance 
+INFO         | Graphics Device Extensions N/A
+DEBUG   | Renderer initialized successfully
+VERBOSE | Created RenderThread. Active RenderThreads: 1
+INFO         | Setting vsync to 60 hz
+DEBUG   | CMD_SET_VSYNC_HZ
+INFO         | Sending adb public key [QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=a003600.virtio_mmio
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196609
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown
+INFO         |   androidboot.qemu.avd_name=appassist_spike
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.cpuvulkan.version=4202496
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=1080x2400
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR37X3X10X0
+INFO         |   androidboot.vbmeta.digest=f4783f80ead68acad890c9ac55fbca12815bd80f8c37edf6690e6bde17baef1f
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6720
+INFO         | Android bootconfig:
+INFO         |   androidboot.boot_devices="a003600.virtio_mmio"
+INFO         |   androidboot.dalvik.vm.heapsize="576m"
+INFO         |   androidboot.debug.hwui.renderer="skiagl"
+INFO         |   androidboot.hardware="ranchu"
+INFO         |   androidboot.hardware.gltransport="pipe"
+INFO         |   androidboot.logcat="*:V"
+INFO         |   androidboot.opengles.version="196609"
+INFO         |   androidboot.qemu="1"
+INFO         |   androidboot.qemu.adb.pubkey="QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown"
+INFO         |   androidboot.qemu.avd_name="appassist_spike"
+INFO         |   androidboot.qemu.camera_hq_edge_processing="0"
+INFO         |   androidboot.qemu.cpuvulkan.version="4202496"
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval="800"
+INFO         |   androidboot.qemu.gltransport.name="pipe"
+INFO         |   androidboot.qemu.hwcodec.avcdec="2"
+INFO         |   androidboot.qemu.hwcodec.hevcdec="2"
+INFO         |   androidboot.qemu.hwcodec.vpxdec="2"
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout="2147483647"
+INFO         |   androidboot.qemu.skin="1080x2400"
+INFO         |   androidboot.qemu.virtiowifi="1"
+INFO         |   androidboot.qemu.vsync="60"
+INFO         |   androidboot.serialno="EMULATOR37X3X10X0"
+INFO         |   androidboot.vbmeta.digest="f4783f80ead68acad890c9ac55fbca12815bd80f8c37edf6690e6bde17baef1f"
+INFO         |   androidboot.vbmeta.hash_alg="sha256"
+INFO         |   androidboot.vbmeta.size="6720"
+DEBUG   | Exited a loader RenderThread @0x76af215e00
+DEBUG   | Found 1 DNS servers:
+DEBUG   | 	192.168.100.1
+DEBUG   | FeatureControl::setIfNotOverriden: Mac80211hwsimUserspaceManaged is changed to disabled
+INFO         | Content of hardware configuration file:
+INFO         | 	hw.cpu.arch = arm64
+INFO         | 	hw.cpu.ncore = 4
+INFO         | 	hw.ramSize = 4096
+INFO         | 	hw.screen = touch
+INFO         | 	hw.mainKeys = false
+INFO         | 	hw.touchpad0 = false
+INFO         | 	hw.touchpad0.width = 600
+INFO         | 	hw.touchpad0.height = 400
+INFO         | 	hw.trackBall = false
+INFO         | 	hw.keyboard = false
+INFO         | 	hw.keyboard.lid = true
+INFO         | 	hw.keyboard.charmap = qwerty2
+INFO         | 	hw.dPad = false
+INFO         | 	hw.rotaryInput = false
+INFO         | 	hw.gsmModem = true
+INFO         | 	hw.gps = true
+INFO         | 	hw.battery = true
+INFO         | 	hw.accelerometer = true
+INFO         | 	hw.accelerometer_uncalibrated = true
+INFO         | 	hw.gyroscope = true
+INFO         | 	hw.audioInput = true
+INFO         | 	hw.audioOutput = true
+INFO         | 	hw.sdCard = true
+INFO         | 	disk.cachePartition = true
+INFO         | 	disk.cachePartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img
+INFO         | 	disk.cachePartition.size = 66m
+INFO         | 	test.quitAfterBootTimeOut = -1
+INFO         | 	test.delayAdbTillBootComplete = 0
+INFO         | 	test.monitorAdb = 0
+INFO         | 	hw.displayless = false
+INFO         | 	hw.lcd.width = 1080
+INFO         | 	hw.lcd.height = 2400
+INFO         | 	hw.lcd.depth = 16
+INFO         | 	hw.lcd.circular = false
+INFO         | 	hw.lcd.density = 420
+INFO         | 	hw.lcd.transparent = false
+INFO         | 	hw.lcd.backlight = true
+INFO         | 	hw.lcd.vsync = 60
+INFO         | 	hw.gltransport = pipe
+INFO         | 	hw.gltransport.asg.writeBufferSize = 1048576
+INFO         | 	hw.gltransport.asg.writeStepSize = 4096
+INFO         | 	hw.gltransport.asg.dataRingSize = 32768
+INFO         | 	hw.gltransport.drawFlushInterval = 800
+INFO         | 	hw.displayRegion.0.1.xOffset = -1
+INFO         | 	hw.displayRegion.0.1.yOffset = -1
+INFO         | 	hw.displayRegion.0.1.width = 0
+INFO         | 	hw.displayRegion.0.1.height = 0
+INFO         | 	hw.displayRegion.0.2.xOffset = -1
+INFO         | 	hw.displayRegion.0.2.yOffset = -1
+INFO         | 	hw.displayRegion.0.2.width = 0
+INFO         | 	hw.displayRegion.0.2.height = 0
+INFO         | 	hw.displayRegion.0.3.xOffset = -1
+INFO         | 	hw.displayRegion.0.3.yOffset = -1
+INFO         | 	hw.displayRegion.0.3.width = 0
+INFO         | 	hw.displayRegion.0.3.height = 0
+INFO         | 	hw.display1.width = 0
+INFO         | 	hw.display1.height = 0
+INFO         | 	hw.display1.density = 0
+INFO         | 	hw.display1.xOffset = -1
+INFO         | 	hw.display1.yOffset = -1
+INFO         | 	hw.display1.flag = 0
+INFO         | 	hw.display2.width = 0
+INFO         | 	hw.display2.height = 0
+INFO         | 	hw.display2.density = 0
+INFO         | 	hw.display2.xOffset = -1
+INFO         | 	hw.display2.yOffset = -1
+INFO         | 	hw.display2.flag = 0
+INFO         | 	hw.display3.width = 0
+INFO         | 	hw.display3.height = 0
+INFO         | 	hw.display3.density = 0
+INFO         | 	hw.display3.xOffset = -1
+INFO         | 	hw.display3.yOffset = -1
+INFO         | 	hw.display3.flag = 0
+INFO         | 	hw.multi_display_window = false
+INFO         | 	hw.hotplug_multi_display = false
+INFO         | 	hw.gpu.enabled = true
+INFO         | 	hw.gpu.mode = lavapipe
+INFO         | 	hw.initialOrientation = portrait
+INFO         | 	hw.camera.back = emulated
+INFO         | 	hw.camera.back.orientation = 90
+INFO         | 	hw.camera.front = none
+INFO         | 	hw.camera.front.orientation = 90
+INFO         | 	vm.heapSize = 576
+INFO         | 	hw.sensors.light = true
+INFO         | 	hw.sensors.pressure = true
+INFO         | 	hw.sensors.humidity = true
+INFO         | 	hw.sensors.proximity = true
+INFO         | 	hw.sensors.magnetic_field = true
+INFO         | 	hw.sensors.magnetic_field_uncalibrated = true
+INFO         | 	hw.sensors.gyroscope_uncalibrated = true
+INFO         | 	hw.sensors.orientation = true
+INFO         | 	hw.sensors.temperature = true
+INFO         | 	hw.sensors.rgbclight = false
+INFO         | 	hw.sensor.hinge = false
+INFO         | 	hw.sensor.hinge.count = 0
+INFO         | 	hw.sensor.hinge.type = 0
+INFO         | 	hw.sensor.hinge.sub_type = 0
+INFO         | 	hw.sensor.hinge.resizable.config = 1
+INFO         | 	hw.sensor.hinge.fold_to_displayRegion.0.1_at_posture = 1
+INFO         | 	hw.sensor.roll = false
+INFO         | 	hw.sensor.roll.count = 0
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.1_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.2_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.3_at_posture = 6
+INFO         | 	hw.sensors.heart_rate = false
+INFO         | 	hw.sensors.wrist_tilt = false
+INFO         | 	hw.sensors.heading = false
+INFO         | 	hw.useext4 = true
+INFO         | 	hw.device.name = pixel_6
+INFO         | 	kernel.path = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
+INFO         | 	kernel.newDeviceNaming = yes
+INFO         | 	kernel.supportsYaffs2 = yes
+INFO         | 	disk.ramdisk.path = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
+INFO         | 	disk.systemPartition.initPath = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
+INFO         | 	disk.systemPartition.size = 2279m
+INFO         | 	disk.vendorPartition.initPath = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
+INFO         | 	disk.vendorPartition.size = 800m
+INFO         | 	disk.dataPartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
+INFO         | 	disk.dataPartition.size = 6g
+INFO         | 	disk.encryptionKeyPartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img
+INFO         | 	PlayStore.enabled = false
+INFO         | 	avd.name = appassist_spike
+INFO         | 	avd.id = appassist_spike
+INFO         | 	fastboot.forceColdBoot = false
+INFO         | 	userdata.useQcow2 = false
+INFO         | 	firstboot.bootFromDownloadableSnapshot = true
+INFO         | 	firstboot.bootFromLocalSnapshot = true
+INFO         | 	firstboot.saveToLocalSnapshot = true
+INFO         | 	android.sdk.root = /Users/chrischeng/Library/Android/sdk
+INFO         | 	android.avd.home = /Users/chrischeng/.android/avd
+INFO         | 	environment.width = 0
+INFO         | 	environment.height = 0
+INFO         | .
+INFO         | QEMU options list:
+INFO         | 	 argv[00] = "/Users/chrischeng/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless"
+INFO         | 	 argv[01] = "-dns-server"
+INFO         | 	 argv[02] = "192.168.100.1"
+INFO         | 	 argv[03] = "-no-audio"
+INFO         | 	 argv[04] = "-serial"
+INFO         | 	 argv[05] = "null"
+INFO         | 	 argv[06] = "-android-ports"
+INFO         | 	 argv[07] = "5566,5567"
+INFO         | 	 argv[08] = "-cpu"
+INFO         | 	 argv[09] = "cortex-a53"
+INFO         | 	 argv[10] = "-machine"
+INFO         | 	 argv[11] = "type=virt"
+INFO         | 	 argv[12] = "-smp"
+INFO         | 	 argv[13] = "cores=4"
+INFO         | 	 argv[14] = "-m"
+INFO         | 	 argv[15] = "4096"
+INFO         | 	 argv[16] = "-lcd-density"
+INFO         | 	 argv[17] = "420"
+INFO         | 	 argv[18] = "-nodefaults"
+INFO         | 	 argv[19] = "-kernel"
+INFO         | 	 argv[20] = "/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu"
+INFO         | 	 argv[21] = "-initrd"
+INFO         | 	 argv[22] = "/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/initrd"
+INFO         | 	 argv[23] = "-drive"
+INFO         | 	 argv[24] = "if=none,index=0,id=vendor,file=/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only"
+INFO         | 	 argv[25] = "-device"
+INFO         | 	 argv[26] = "virtio-blk-device,drive=vendor"
+INFO         | 	 argv[27] = "-drive"
+INFO         | 	 argv[28] = "if=none,index=1,id=encrypt,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[29] = "-device"
+INFO         | 	 argv[30] = "virtio-blk-device,drive=encrypt"
+INFO         | 	 argv[31] = "-drive"
+INFO         | 	 argv[32] = "if=none,index=2,id=userdata,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[33] = "-device"
+INFO         | 	 argv[34] = "virtio-blk-device,drive=userdata"
+INFO         | 	 argv[35] = "-drive"
+INFO         | 	 argv[36] = "if=none,index=3,id=cache,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[37] = "-device"
+INFO         | 	 argv[38] = "virtio-blk-device,drive=cache"
+INFO         | 	 argv[39] = "-drive"
+INFO         | 	 argv[40] = "if=none,index=4,id=system,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[41] = "-device"
+INFO         | 	 argv[42] = "virtio-blk-device,drive=system"
+INFO         | 	 argv[43] = "-netdev"
+INFO         | 	 argv[44] = "user,id=mynet"
+INFO         | 	 argv[45] = "-device"
+INFO         | 	 argv[46] = "virtio-net-device,netdev=mynet"
+INFO         | 	 argv[47] = "-chardev"
+INFO         | 	 argv[48] = "null,id=forhvc0"
+INFO         | 	 argv[49] = "-chardev"
+INFO         | 	 argv[50] = "null,id=forhvc1"
+INFO         | 	 argv[51] = "-device"
+INFO         | 	 argv[52] = "virtio-serial-pci,ioeventfd=off"
+INFO         | 	 argv[53] = "-device"
+INFO         | 	 argv[54] = "virtconsole,chardev=forhvc0"
+INFO         | 	 argv[55] = "-device"
+INFO         | 	 argv[56] = "virtconsole,chardev=forhvc1"
+INFO         | 	 argv[57] = "-chardev"
+INFO         | 	 argv[58] = "netsim,id=uwb"
+INFO         | 	 argv[59] = "-device"
+INFO         | 	 argv[60] = "virtconsole,chardev=uwb,name=uwb"
+INFO         | 	 argv[61] = "-chardev"
+INFO         | 	 argv[62] = "netsim,id=bluetooth"
+INFO         | 	 argv[63] = "-device"
+INFO         | 	 argv[64] = "virtserialport,chardev=bluetooth,name=bluetooth"
+INFO         | 	 argv[65] = "-device"
+INFO         | 	 argv[66] = "virtio-serial,ioeventfd=off"
+INFO         | 	 argv[67] = "-chardev"
+INFO         | 	 argv[68] = "socket,port=53781,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem"
+INFO         | 	 argv[69] = "-device"
+INFO         | 	 argv[70] = "virtserialport,chardev=modem,name=modem"
+INFO         | 	 argv[71] = "-device"
+INFO         | 	 argv[72] = "virtio-rng-device"
+INFO         | 	 argv[73] = "-show-cursor"
+INFO         | 	 argv[74] = "-netdev"
+INFO         | 	 argv[75] = "user,id=virtio-wifi,dhcpstart=10.0.2.16"
+INFO         | 	 argv[76] = "-device"
+INFO         | 	 argv[77] = "virtio-wifi-pci,netdev=virtio-wifi"
+INFO         | 	 argv[78] = "-device"
+INFO         | 	 argv[79] = "virtio-vsock-pci,guest-cid=77"
+INFO         | 	 argv[80] = "-L"
+INFO         | 	 argv[81] = "/Users/chrischeng/Library/Android/sdk/emulator/lib/pc-bios"
+INFO         | 	 argv[82] = "-soundhw"
+INFO         | 	 argv[83] = "virtio-snd-pci"
+INFO         | 	 argv[84] = "-append"
+INFO         | 	 argv[85] = "8250.nr_uarts=1 no_timer_check keep_bootcon earlyprintk=ttyAMA0 console=0 cma=296M@0-4G mac80211_hwsim.radios=1 loop.max_part=7 printk.devkmsg=on bootconfig"
+INFO         | 	 argv[86] = "-android-hw"
+INFO         | 	 argv[87] = "/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini"
+INFO         | Concatenated QEMU options: /Users/chrischeng/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless -dns-server 192.168.100.1 -no-audio -serial null -android-ports 5566,5567 -cpu cortex-a53 -machine type=virt -smp cores=4 -m 4096 -lcd-density 420 -nodefaults -kernel /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu -initrd /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/initrd -drive if=none,index=0,id=vendor,file=/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only -device virtio-blk-device,drive=vendor -drive if=none,index=1,id=encrypt,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=encrypt -drive if=none,index=2,id=userdata,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=userdata -drive if=none,index=3,id=cache,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=cache -drive if=none,index=4,id=system,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=system -netdev user,id=mynet -device virtio-net-device,netdev=mynet -chardev null,id=forhvc0 -chardev null,id=forhvc1 -device virtio-serial-pci,ioeventfd=off -device virtconsole,chardev=forhvc0 -device virtconsole,chardev=forhvc1 -chardev netsim,id=uwb -device virtconsole,chardev=uwb,name=uwb -chardev netsim,id=bluetooth -device virtserialport,chardev=bluetooth,name=bluetooth -device virtio-serial,ioeventfd=off -chardev socket,port=53781,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem -device virtserialport,chardev=modem,name=modem -device virtio-rng-device -show-cursor -netdev user,id=virtio-wifi,dhcpstart=10.0.2.16 -device virtio-wifi-pci,netdev=virtio-wifi -device virtio-vsock-pci,guest-cid=77 -L /Users/chrischeng/Library/Android/sdk/emulator/lib/pc-bios -soundhw virtio-snd-pci -append '8250.nr_uarts=1 no_timer_check keep_bootcon earlyprintk=ttyAMA0 console=0 cma=296M@0-4G mac80211_hwsim.radios=1 loop.max_part=7 printk.devkmsg=on bootconfig' -android-hw /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini
+DEBUG   | Android qemu version 37.3.10.0 (build_id 16970787) (CL:N/A)
+DEBUG   | Starting QEMU main loop
+DEBUG   | registered 'boot-properties' qemud service
+DEBUG   | Adding boot property: 'ro.opengles.version' = '196609'
+DEBUG   | Adding boot property: 'qemu.sf.fake_camera' = 'back'
+DEBUG   | Adding boot property: 'qemu.adb.secure' = '1'
+DEBUG   | Adding boot property: 'dalvik.vm.heapsize' = '576m'
+DEBUG   | Adding boot property: 'qemu.hw.mainkeys' = '0'
+DEBUG   | Adding boot property: 'qemu.sf.lcd_density' = '420'
+DEBUG   | goldfish_events.have-dpad: false
+DEBUG   | goldfish_events.have-trackball: false
+DEBUG   | goldfish_events.have-camera: true
+DEBUG   | goldfish_events.have-keyboard: false
+DEBUG   | goldfish_events.have-lidswitch: true
+DEBUG   | goldfish_events.have-tabletmode: false
+DEBUG   | goldfish_events.have-touch: true
+DEBUG   | goldfish_events.have-multitouch: false
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+qemu-system-aarch64-headless: qemu_mprotect__osdep: mprotect failed: Permission denied
+INFO         | Monitoring duration of emulator setup.
+DEBUG   | android_hw_fingerprint_init: fingerprint qemud listen service initialized
+INFO         | Activated packet streamer for uwb emulation
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Successfully initialized netsim WiFi
+DEBUG   | emulator_window_fb_rotate
+DEBUG   | CMD_SET_DISPLAY_CONFIGS
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+DEBUG   | CMD_SET_DISPLAY_ACTIVE_CONFIG
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 2400 dpi 0
+INFO         | setDisplayActiveConfig: id:0, 1080x2400
+DEBUG   | Adjusting window size by 0.38x for hw_lcd_density
+DEBUG   | adisplay_init: Creating skin display surface 1080x2400
+DEBUG   | Sending CMD_REPAINT to reposting thread
+DEBUG   | Sending CMD_REPAINT to reposting thread
+DEBUG   | Sending CMD_REPAINT to reposting thread
+DEBUG   | Reposting thread dequeueing a CMD_REPAINT
+DEBUG   | Reposting framebuffer.
+DEBUG   | No repost: no last posted color buffer
+DEBUG   | Reposting thread dequeueing a CMD_REPAINT
+DEBUG   | Reposting framebuffer.
+DEBUG   | No repost: no last posted color buffer
+DEBUG   | Reposting thread dequeueing a CMD_REPAINT
+DEBUG   | Reposting framebuffer.
+DEBUG   | No repost: no last posted color buffer
+DEBUG   | config multidisplay with config.ini 0x0 0x0 0x0
+DEBUG   | ver_initialize: Setting search paths with 2 entries
+INFO         | emulatorSetupEnvironment: Environment scene is not required
+DEBUG   | added one RIL client
+DEBUG   | Crash info: sessionId=
+DEBUG   | Crash info: ro.build.fingerprint=google/sdk_gphone64_arm64/emu64a:16/BP41.250916.009.A1/14246511:user/dev-keys
+DEBUG   | Crash info: avd_space=154382692352
+DEBUG   | Crash info: free_ram=29020
+DEBUG   | Crash info: hw.gpu.enabled=no
+DEBUG   | Crash info: cpu_cores=10
+DEBUG   | Crash info: PlayStore.enabled=no
+DEBUG   | Crash info: hw.ramSize=4096
+DEBUG   | Crash info: hw.lcd.width=1080
+DEBUG   | Crash info: hw.sensor.hinge=no
+DEBUG   | Crash info: hw.cpu.ncore=4
+DEBUG   | Crash info: hw.gpu.mode=auto
+DEBUG   | Crash info: hw.lcd.height=2400
+DEBUG   | Crash info: disk.dataPartition.size=6442450944
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.

@@ -1,0 +1,29 @@
+[package]
+name = "native"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+wrtc = ["dep:webrtc", "dep:tokio", "dep:bytes"]
+s0m = ["dep:str0m"]
+
+[dependencies]
+webrtc = { version = "0.21.4", optional = true }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "net"], optional = true }
+bytes = { version = "1", optional = true }
+str0m = { version = "0.26.0", optional = true }
+serde_json = "1"
+
+[target.'cfg(target_os = "android")'.dependencies]
+ndk = { version = "0.9.0", features = ["media", "api-level-28"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "unwind"
