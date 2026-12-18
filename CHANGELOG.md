@@ -17,7 +17,7 @@ Applies owner decisions D1 to D12, all accepted 2026-12-18 ([docs/phase0/09](doc
 - PRD P05, P08: 15 s reconnect grace inside a valid session (audit F8); fault isolation (audit F4).
 - PRD P06: TURN over TCP 443 for the MVP, TURN over TLS limit documented (D12).
 - PRD P07: one organisation per deployment with tenant-scoped queries kept (D6); tamper-evident audit; configurable 30-day retention (D8).
-- PLAN: reduced MVP, 12.5 to 18.5 weeks including the spike (D10), replacing 8 to 12 weeks.
+- PLAN: reduced MVP, 12.5 to 18.5 weeks including the spike (D10), replacing 8 to 12 weeks. G3.4 keeps the D9 identity provider pair instead of the reduced plan's single provider; the estimate was not re-derived for that.
 - ARCHITECTURE, HANDOFF: aligned with the above.
 
 ### Requirement ID map
@@ -29,11 +29,11 @@ IDs are kept; none removed or renumbered.
 | P02 | P02 | Brute force named; gated by G1.1 to G1.3 |
 | P03 | P03 | Opt-in masking → default-deny with explicit unmask |
 | P04 | P04 | "720p-equivalent, 10–15 fps" → long side 1280 px, median ≥10 fps, p10 ≥8 fps |
-| P05 | P05 | "No automatic resume" → ≤15 s reconnect grace within a valid session; ended sessions never resume |
+| P05 | P05 | Logout, revoke and expiry end the session; "no automatic resume" → ≤15 s reconnect grace within a valid session; ended sessions never resume |
 | P06 | P06 | TURN over TCP 443; TURN over TLS limit documented |
-| P07 | P07 | Multi-tenant isolation → one organisation per deployment, tenant scoping kept; audit retention 30 days configurable |
-| P08 | P08 | Fault injection list added |
-| P09 | P09 | `unmask` added to the documented API |
+| P07 | P07 | Multi-tenant isolation → one organisation per deployment, tenant scoping kept; tamper-evident audit; retention configurable, default 30 days (final default after the privacy review) |
+| P08 | P08 | Failure list extended (encoder, FFI, server); reconnect follows P05's 15 s grace instead of always requiring new consent (audit F8) |
+| P09 | P09 | `unmask` and `dispose` added to the documented API |
 | P10 to P13 | P10 to P13 | Unchanged |
 
 ### Gate ID map
@@ -45,7 +45,7 @@ IDs are kept; none removed or renumbered.
 | Phase 2 exit | M2 and M3, G2 |
 | Phase 3 exit | M4, G3 |
 | Phase 4 exit | M5, G4 |
-| (none) | M6 pilot, after the privacy review |
+| Phase 4 (pilot work) | M6 pilot; real people's data only after the privacy review |
 | A01 Pairing | G1.1, G1.2, G1.3, G1.4 |
 | A02 Privacy | G2.1, G2.2, G2.3 |
 | A03 Lifecycle | G3.1, G3.2, G3.3 |
@@ -61,7 +61,7 @@ IDs are kept; none removed or renumbered.
 | (none, from success metrics) | G4.3, G4.6 |
 
 ### Open preconditions
-Owner: pilot jurisdiction and privacy review (P-D2), trademark clearance (P-D4), reference device models (P-D5), thresholds frozen from spike results (P-D7), identity provider pair (P-D9). Details in [docs/phase0/09](docs/phase0/09-open-decisions.md).
+Owner: pilot jurisdiction and privacy review (P-D2), trademark clearance (P-D4), reference device models (P-D5), thresholds frozen from spike results (P-D7), identity provider pair (P-D9). The final audit retention default follows the privacy review (D8). Details in [docs/phase0/09](docs/phase0/09-open-decisions.md).
 
 ## v0.1.0
 Initial planning package (`spec/`).

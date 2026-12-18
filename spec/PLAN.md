@@ -1,7 +1,7 @@
 # Implementation plan and release gates v0.2.0
 Reduced MVP, accepted 2026-12-18 (D10), with every privacy gate kept. Source: [docs/phase0/08](../docs/phase0/08-plan-v0.2.0.md) and [07](../docs/phase0/07-acceptance-gates.md). Estimates are for one experienced engineer at full time, in working weeks, and are judgement, not measured velocity. No implementation performed. "v0.2.0" is the planning-package version, not the product version.
 
-Reduced MVP scope: one organisation per deployment (tenant column and tenant-scoped queries kept, no tenant admin; D6); backup, restore and rollback documented rather than automated; accessibility gate on the console only; integration-time study unchanged. Every privacy gate (G2.1 to G2.3, G3.1 to G3.3, G3.6) stays.
+Reduced MVP scope: one organisation per deployment (tenant column and tenant-scoped queries kept, no tenant admin; D6); backup, restore and rollback documented rather than automated; accessibility gate on the console only; integration-time study unchanged. Exception: G3.4 tests the identity provider pair accepted under D9 rather than 08's single provider; the estimate was not re-derived for that, and the owner confirms when closing P-D9. Every privacy gate (G2.1 to G2.3, G3.1 to G3.3, G3.6) stays.
 
 ## Milestones
 | Milestone | Work | Gate | Weeks |
@@ -13,7 +13,7 @@ Reduced MVP scope: one organisation per deployment (tenant column and tenant-sco
 | M3 Media transport | MediaCodec encoder, chosen WebRTC stack, browser console viewer, coturn integration (TURN over TCP 443), bandwidth adaptation, fault isolation | G2.4 to G2.6 | 3 to 4.5 |
 | M4 Lifecycle and deployment | Stop, lock, background, revoke, reconnect grace, deployment docs and scripted check, documented backup/restore and rollback, audit hash chain | G3 | 1 to 1.5 |
 | M5 Hardening and release | Benchmarks on reference devices, soak, security review, console accessibility, packaging, SBOM, docs, integration-time study | G4 | 1.5 to 2.5 |
-| M6 Pilot | Only after the privacy review (D2) and with no card-data screens (D3); synthetic data until then; pilot masking inventory | Pilot sign-off | not estimated (depends on pilot partner) |
+| M6 Pilot | Real people's data only after the privacy review (D2); before it, synthetic data only. No card-data screens (D3); pilot masking inventory | Pilot sign-off | not estimated (depends on pilot partner) |
 | **Total M0.5 to M5** | | | **12.5 to 18.5** |
 
 Add 20 % contingency if the spike selects the libwebrtc fallback or paint-command capture.
@@ -57,7 +57,7 @@ A gate passes only with a linked artefact: CI run, test report or benchmark CSV.
 | G3.3 | Reconnect: a ≤15 s network drop (N4) recovers only while the session is valid and shows "Reconnecting" in-app; a drop longer than the grace window (N5) ends the session, sends no further frames and needs new consent |
 | G3.4 | **Deployment**: from a fresh Linux VM, the documented steps bring up TLS, OIDC (the provider pair chosen under D9: one self-hostable, one hosted), coturn with TURN over TCP 443 and the console, and a session completes; a scripted check verifies it. Deployment docs state the TURN-over-TLS limit |
 | G3.5 | **Reduced MVP**: SQLite backup/restore and one-minor-version upgrade/rollback procedures are documented; automated restore and rollback verification is deferred to the full MVP |
-| G3.6 | Audit records contain no frames, tokens or canary strings (automated log and DB scan); hash chain verifies; retention is configurable with a 30-day default (D8) |
+| G3.6 | Audit records contain no frames, tokens or canary strings (automated log and DB scan); hash chain verifies; retention is configurable with a 30-day default (D8; final default after the privacy review) |
 
 ### G4 Release (host safety, security, SDK quality)
 | ID | Criterion |
