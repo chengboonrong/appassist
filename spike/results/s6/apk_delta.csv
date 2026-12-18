@@ -1,0 +1,11 @@
+variant,abi,apk_bytes,delta_vs_empty_bytes,delta_MiB
+empty,arm64-v8a,14773339,0,0.00
+empty,armeabi-v7a,12073091,0,0.00
+core,arm64-v8a,15314084,540745,0.52
+core,armeabi-v7a,12449998,376907,0.36
+wrtc,arm64-v8a,20147364,5374025,5.13
+wrtc,armeabi-v7a,15612110,3539019,3.38
+s0m,arm64-v8a,20262052,5488713,5.23
+s0m,armeabi-v7a,15628494,3555403,3.39
+fwebrtc,arm64-v8a,27511726,12738387,12.15
+fwebrtc,armeabi-v7a,19272754,7199663,6.87

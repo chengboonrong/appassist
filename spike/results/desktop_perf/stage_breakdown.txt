@@ -1,0 +1,8 @@
+s2_scroll_list_A_10 | n=1800 | toimage_ms med 9.54 p95 13.68 max 22.29 | bytes_ms med 1.08 p95 3.73 max 15.21 | copy_mask_ms med 0.25 p95 0.57 max 7.86 | total_ms med 11.04 p95 17.00 max 27.74 | 577x1280
+s2_scroll_list_A_15 | n=2727 | toimage_ms med 8.81 p95 11.07 max 42.86 | bytes_ms med 0.59 p95 1.78 max 9.43 | copy_mask_ms med 0.23 p95 0.29 max 7.22 | total_ms med 9.70 p95 13.07 max 43.78 | 577x1280
+s2_scroll_list_B_10 | n=1800 | toimage_ms med 10.66 p95 14.35 max 22.56 | bytes_ms med 1.11 p95 3.82 max 46.93 | copy_mask_ms med 0.25 p95 0.70 max 5.39 | total_ms med 12.24 p95 17.61 max 57.32 | 577x1280
+s2_scroll_list_B_15 | n=2727 | toimage_ms med 8.80 p95 11.08 max 42.24 | bytes_ms med 0.59 p95 1.78 max 8.10 | copy_mask_ms med 0.23 p95 0.29 max 15.11 | total_ms med 9.75 p95 12.91 max 43.20 | 577x1280
+s2_static_form_A_10 | n=1790 | toimage_ms med 12.03 p95 15.80 max 112.27 | bytes_ms med 1.10 p95 2.81 max 109.71 | copy_mask_ms med 0.42 p95 0.80 max 25.84 | total_ms med 13.62 p95 18.12 max 226.01 | 577x1280
+s2_static_form_A_15 | n=2719 | toimage_ms med 9.77 p95 13.40 max 43.22 | bytes_ms med 0.98 p95 2.03 max 90.38 | copy_mask_ms med 0.40 p95 0.99 max 11.88 | total_ms med 11.41 p95 15.57 max 106.91 | 577x1280
+s2_static_form_B_10 | n=1800 | toimage_ms med 12.43 p95 15.95 max 29.86 | bytes_ms med 1.26 p95 1.99 max 11.84 | copy_mask_ms med 0.24 p95 0.38 max 9.22 | total_ms med 13.85 p95 17.97 max 32.11 | 577x1280
+s2_static_form_B_15 | n=2727 | toimage_ms med 9.77 p95 13.32 max 51.61 | bytes_ms med 1.22 p95 1.87 max 20.04 | copy_mask_ms med 0.24 p95 0.38 max 18.06 | total_ms med 11.29 p95 15.13 max 52.43 | 577x1280

@@ -1,0 +1,4 @@
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          Main Display: Yes
+          Display Type: Built-in Liquid Retina XDR Display
+          Resolution: 3456 x 2234 Retina

@@ -1,0 +1,11 @@
+group,runs,frames,cap_med_ms,cap_p95_ms,fps_med,fps_p10,fps_buckets,holds,hold_pct,ui_frames,jank_pct
+s1_scroll_list_none,3,0,nan,nan,nan,nan,0,0,,13460,0.02
+s1_static_form_none,3,0,nan,nan,nan,nan,0,0,,0,
+s2_scroll_list_A_10,3,1800,11.04,17.0,10,10,177,0,0.0,13468,0.01
+s2_scroll_list_A_15,3,2727,9.7,13.07,15,15,177,0,0.0,13473,0.0
+s2_scroll_list_B_10,3,1800,12.24,17.61,10,10,177,0,0.0,13463,0.01
+s2_scroll_list_B_15,3,2727,9.75,12.91,15,15,177,0,0.0,13481,0.01
+s2_static_form_A_10,3,1790,13.62,18.12,10,10,177,0,0.0,1789,0.0
+s2_static_form_A_15,3,2719,11.41,15.57,15,15,177,0,0.0,2719,0.0
+s2_static_form_B_10,3,1800,13.85,17.97,10,10,177,0,0.0,1800,0.0
+s2_static_form_B_15,3,2727,11.29,15.13,15,15,177,0,0.0,2724,0.0

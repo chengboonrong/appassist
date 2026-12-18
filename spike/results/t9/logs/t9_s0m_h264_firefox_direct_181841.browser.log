@@ -1,0 +1,16 @@
+*** You are running in headless mode.
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+sysctlbyname for kern.hv_vmm_present failed with status -1sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+sandbox_extension_issue_file_to_process failed for /Applications/Firefox.app/Contents/MacOS/plugin-container.app: 1 (Operation not permitted)
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

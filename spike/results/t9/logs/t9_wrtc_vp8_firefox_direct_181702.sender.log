@@ -1,0 +1,5 @@
+[sender] 200 frames from /tmp/spike/media/testsrc_576x1280_10fps.ivf
+[wrtc] connection state connecting
+[wrtc] connection state connected
+[wrtc] connection state disconnected
+[sender] fed 253 frames, 947060 bytes

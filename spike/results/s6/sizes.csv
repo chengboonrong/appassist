@@ -1,0 +1,10 @@
+empty,arm64-v8a,apk,14773339
+empty,armeabi-v7a,apk,12073091
+core,arm64-v8a,apk,15314084
+core,armeabi-v7a,apk,12449998
+wrtc,arm64-v8a,apk,20147364
+wrtc,armeabi-v7a,apk,15612110
+s0m,arm64-v8a,apk,20262052
+s0m,armeabi-v7a,apk,15628494
+fwebrtc,arm64-v8a,apk,27511726
+fwebrtc,armeabi-v7a,apk,19272754

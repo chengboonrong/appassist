@@ -1,0 +1,4 @@
+[sender] 200 frames from /tmp/spike/media/testsrc_576x1280_10fps.ivf
+[s0m] connected after 25.094083ms
+[sender] fed 216 frames, 807603 bytes
+[sender] error: no writer
