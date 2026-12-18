@@ -1,0 +1,109 @@
+==> Downloading Homebrew API data
+✔︎ JSON API packages.arm64_golden_gate.jws.json
+Warning: The following taps are not trusted:
+  btwld/fvm
+  steipete/tap
+  tw93/tap
+
+Homebrew is currently ignoring formulae, casks and commands
+from these taps because tap trust is required.
+Untap them with:
+  brew untap btwld/fvm steipete/tap tw93/tap
+Trust specific formulae, casks and commands with:
+  brew trust --formula <user>/<tap>/<formula>
+  brew trust --cask <user>/<tap>/<cask>
+  brew trust --command <user>/<tap>/<command>
+Whole-tap trust is broader and includes all current and future formulae,
+casks and commands from the listed taps. Trust whole taps with:
+  brew trust btwld/fvm steipete/tap tw93/tap
+For more information, see:
+  https://docs.brew.sh/Tap-Trust
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest coturn (4.19.2)
+==> Would install 1 formula:
+coturn 4.19.2 (901.4KB)
+==> Would install 2 dependencies for coturn:
+hiredis   1.5.1
+icu4c@79  79.1
+==> Would upgrade 5 dependencies for coturn:
+ca-certificates  2026-11-05 -> 2026-12-03
+openssl@4        4.1.0      -> 4.1.1
+libevent         2.1.12_1   -> 2.1.13_1
+krb5             1.22.2     -> 1.22.4
+libpq            18.3       -> 19.0
+==> Fetching downloads for: coturn
+✔︎ Bottle Manifest hiredis (1.5.1)
+✔︎ Bottle Manifest ca-certificates (2026-12-03)
+✔︎ Bottle Manifest libpq (19.0)
+✔︎ Bottle Manifest openssl@4 (4.1.1)
+✔︎ Bottle Manifest krb5 (1.22.4)
+✔︎ Bottle Manifest libevent (2.1.13_1)
+✔︎ Bottle Manifest icu4c@79 (79.1)
+✔︎ Bottle ca-certificates (2026-12-03)
+✔︎ Bottle krb5 (1.22.4)
+✔︎ Bottle hiredis (1.5.1)
+✔︎ Bottle libevent (2.1.13_1)
+✔︎ Bottle coturn (4.19.2)
+✔︎ Bottle openssl@4 (4.1.1)
+✔︎ Bottle libpq (19.0)
+✔︎ Bottle icu4c@79 (79.1)
+==> Installing dependencies for coturn: hiredis, libevent, icu4c@79, krb5 and libpq
+==> Installing coturn dependency: hiredis (1.5.1)
+==> Pouring hiredis--1.5.1.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/hiredis/1.5.1: 53 files, 555.5KB
+==> Upgrading coturn dependency: libevent (2.1.12_1 -> 2.1.13_1)
+==> Pouring libevent--2.1.13_1.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libevent/2.1.13_1: 58 files, 2.3MB
+==> Installing coturn dependency: icu4c@79 (79.1)
+==> Pouring icu4c@79--79.1.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/icu4c@79/79.1: 279 files, 88.6MB
+==> Upgrading coturn dependency: krb5 (1.22.2 -> 1.22.4)
+==> Installing dependencies for krb5: ca-certificates and openssl@4
+==> Upgrading krb5 dependency: ca-certificates (2026-11-05 -> 2026-12-03)
+==> Pouring ca-certificates--2026-12-03.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-12-03: 5 files, 186.2KB
+==> Upgrading krb5 dependency: openssl@4 (4.1.0 -> 4.1.1)
+==> Pouring openssl@4--4.1.1.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@4/4.1.1: 6,873 files, 24.7MB
+==> Installing krb5
+==> Pouring krb5--1.22.4.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/krb5/1.22.4: 163 files, 5.2MB
+==> Upgrading coturn dependency: libpq (18.3 -> 19.0)
+==> Pouring libpq--19.0.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libpq/19.0: 2,463 files, 36.1MB
+==> Installing coturn
+==> Pouring coturn--4.19.2.arm64_golden_gate.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/coturn/4.19.2: 122 files, 2.9MB
+==> Caveats
+==> coturn
+To start coturn now and restart at login:
+  brew services start coturn
+Or, if you don't want/need a background service you can just run:
+  /opt/homebrew/opt/coturn/bin/turnserver -c /opt/homebrew/etc/turnserver.conf
+Warning: The following taps are not trusted:
+  btwld/fvm
+  steipete/tap
+  tw93/tap
+
+Homebrew is currently ignoring formulae, casks and commands
+from these taps because tap trust is required.
+Untap them with:
+  brew untap btwld/fvm steipete/tap tw93/tap
+Trust specific formulae, casks and commands with:
+  brew trust --formula <user>/<tap>/<formula>
+  brew trust --cask <user>/<tap>/<cask>
+  brew trust --command <user>/<tap>/<command>
+Whole-tap trust is broader and includes all current and future formulae,
+casks and commands from the listed taps. Trust whole taps with:
+  brew trust btwld/fvm steipete/tap tw93/tap
+For more information, see:
+  https://docs.brew.sh/Tap-Trust
+
+==> Fetching downloads for: firefox
+✔︎ Cask firefox (162.0.1)
+==> Installing Cask firefox
+==> Moving App 'Firefox.app' to '/Applications/Firefox.app'
+==> Linking Command Wrapper 'firefox' to '/opt/homebrew/bin/firefox'
+🍺  firefox was successfully installed!
+done
