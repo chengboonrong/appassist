@@ -1,17 +1,16 @@
 // AppAssist Phase 0 spike test app. Throwaway code (spike/phase0 branch only).
 // Design: docs/phase0/03-capture-encoding-spike-design.md
-// Every run is configured by the launch route, for example
+// Every run is configured by a route string, for example
 //   /run?screen=static_form&mode=A&fps=10&secs=300&warm=60&run=s2_a_static_10_r1
-// and writes CSVs to /sdcard/Android/data/com.appassist.spike_app/files/<run>/.
+// Android: the launch route; macOS desktop: env SPIKE_ROUTE (plus SPIKE_OUT, SPIKE_LIB).
+// Writes CSVs to <out>/<run>/ (Android: /sdcard/Android/data/com.appassist.spike_app/files).
 // ignore_for_file: invalid_use_of_protected_member, invalid_use_of_visible_for_testing_member
 import 'dart:async';
 import 'dart:convert';
 import 'dart:ffi' as ffi;
 import 'dart:io';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
@@ -32,9 +31,12 @@ late final IOSink timingSink;
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  final uri = Uri.parse(ui.PlatformDispatcher.instance.defaultRouteName);
-  cfg = Map.of(uri.queryParameters);
-  outDir = Directory('$pkgDir/${c('run', 'adhoc')}')..createSync(recursive: true);
+  final route = Platform.isAndroid
+      ? ui.PlatformDispatcher.instance.defaultRouteName
+      : Platform.environment['SPIKE_ROUTE'] ?? '/run';
+  cfg = Map.of(Uri.parse(route).queryParameters);
+  final base = Platform.isAndroid ? pkgDir : Platform.environment['SPIKE_OUT'] ?? '/tmp/spike/runs';
+  outDir = Directory('$base/${c('run', 'adhoc')}')..createSync(recursive: true);
   File('${outDir.path}/config.json').writeAsStringSync(jsonEncode(cfg));
   timingSink = File('${outDir.path}/timing.csv').openWrite()
     ..writeln('vsync_us,build_us,raster_us,total_us');
@@ -143,7 +145,9 @@ typedef _VoidN = ffi.Int32 Function();
 typedef _VoidD = int Function();
 
 class Native {
-  Native() : lib = ffi.DynamicLibrary.open('libaaspike.so') {
+  Native()
+      : lib = ffi.DynamicLibrary.open(
+            Platform.isAndroid ? 'libaaspike.so' : Platform.environment['SPIKE_LIB']!) {
     buf = lib.lookupFunction<_BufN, _BufD>('aa_buf');
     submit = lib.lookupFunction<_SubN, _SubD>('aa_submit');
     _init = lib.lookupFunction<_StrN, _StrD>('aa_init');
@@ -192,14 +196,7 @@ class Runner {
       final r = longSide / (logical.longestSide);
       final initCfg = Map<String, dynamic>.from(cfg)
         ..['out_dir'] = outDir.path
-        ..['meta'] = jsonEncode({
-          'r': r,
-          'cell_px': 12 * r,
-          'x0': 8 * r,
-          'y0': 8 * r,
-          'logical_w': logical.width,
-          'logical_h': logical.height,
-        });
+        ..['meta'] = jsonEncode({'r': r, 'logical_w': logical.width, 'logical_h': logical.height});
       final rc = native!.init(jsonEncode(initCfg));
       _log('native init rc=$rc');
     }
@@ -342,6 +339,7 @@ class Runner {
     await timingSink.close();
     File('${outDir.path}/DONE').writeAsStringSync('ok');
     _log('done $summary');
+    if (!Platform.isAndroid) exit(0);
   }
 }
 
@@ -359,10 +357,7 @@ class SpikeApp extends StatelessWidget {
       theme: ThemeData(colorSchemeSeed: Colors.indigo),
       builder: (context, child) => RepaintBoundary(
         key: boundaryKey,
-        child: Stack(children: [
-          child!,
-          if (c('g2g', '0') == '1') const Positioned(left: 4, top: 4, child: G2GCode()),
-        ]),
+        child: child!,
       ),
       home: switch (screen) {
         'scroll_list' => const ScrollList(),
@@ -689,7 +684,7 @@ class _PlatformViewScreenState extends State<PlatformViewScreen> {
           padding: const EdgeInsets.all(16),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             const Text('WebView (platform view):'),
-            const SizedBox(width: 300, height: 200, child: AndroidView(viewType: 'canary-webview')),
+            const SizedBox(width: 300, height: 200, child: AndroidView(viewType: 'canary-webview')), // Android only
             const SizedBox(height: 16),
             const Text('Texture:'),
             SizedBox(
@@ -699,43 +694,4 @@ class _PlatformViewScreenState extends State<PlatformViewScreen> {
           ]),
         ),
       );
-}
-
-/// Glass-to-glass Method 2 code: 40 cells (32-bit wall-clock ms + 8-bit checksum), redrawn every frame.
-class G2GCode extends StatefulWidget {
-  const G2GCode({super.key});
-  @override
-  State<G2GCode> createState() => _G2GCodeState();
-}
-
-class _G2GCodeState extends State<G2GCode> with SingleTickerProviderStateMixin {
-  late final Ticker ticker = createTicker((_) => setState(() {}))..start();
-  @override
-  void dispose() {
-    ticker.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) =>
-      CustomPaint(size: const Size(10 * 12 + 8, 4 * 12 + 8), painter: _G2GPainter());
-}
-
-class _G2GPainter extends CustomPainter {
-  @override
-  void paint(Canvas canvas, Size size) {
-    final v = DateTime.now().millisecondsSinceEpoch & 0xFFFFFFFF;
-    final sum = ((v & 0xFF) + ((v >> 8) & 0xFF) + ((v >> 16) & 0xFF) + ((v >> 24) & 0xFF)) & 0xFF;
-    final bits = (v << 8) | sum; // 40 bits, MSB first
-    canvas.drawRect(Offset.zero & size, Paint()..color = const Color(0xFFFFFFFF));
-    final black = Paint()..color = const Color(0xFF000000);
-    for (var i = 0; i < 40; i++) {
-      if ((bits >> (39 - i)) & 1 == 1) {
-        canvas.drawRect(Rect.fromLTWH(4 + (i % 10) * 12.0, 4 + (i ~/ 10) * 12.0, 12, 12), black);
-      }
-    }
-  }
-
-  @override
-  bool shouldRepaint(_) => true;
 }

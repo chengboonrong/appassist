@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Spike receiver: standard RTCPeerConnection, browser is the offerer (recvonly video).
+     Query: room, name, secs, codec=h264|vp8, policy=all|relay, turn=<url>, dump=0|1 -->
+<meta charset="utf-8">
+<video id="v" autoplay muted playsinline style="max-width:100%"></video>
+<canvas id="c" style="display:none"></canvas>
+<pre id="out"></pre>
+<script>
+const q = Object.fromEntries(new URLSearchParams(location.search));
+const name = q.name || 'run', secs = +(q.secs || 20), codec = (q.codec || 'h264').toLowerCase();
+const t0 = performance.now();
+const log = (o) => fetch('/log?name=' + name, {method: 'POST', body: JSON.stringify({t: Math.round(performance.now() - t0), ua: navigator.userAgent, ...o})});
+const out = (s) => document.getElementById('out').textContent += s + '\n';
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
+async function main() {
+  const iceServers = q.turn ? [{urls: q.turn, username: 'spike', credential: 'spike'}] : [];
+  const pc = new RTCPeerConnection({iceServers, iceTransportPolicy: q.policy === 'relay' ? 'relay' : 'all'});
+  const tr = pc.addTransceiver('video', {direction: 'recvonly'});
+  if (tr.setCodecPreferences && RTCRtpReceiver.getCapabilities) {
+    const caps = RTCRtpReceiver.getCapabilities('video').codecs;
+    const want = caps.filter(c => c.mimeType.toLowerCase() === 'video/' + codec &&
+      (codec !== 'h264' || /packetization-mode=1/.test(c.sdpFmtpLine || '')));
+    const rest = caps.filter(c => /rtx|red|ulpfec/i.test(c.mimeType));
+    if (want.length) tr.setCodecPreferences([...want, ...rest]);
+  }
+  let tSrd = 0, tFirst = 0, frames = 0, seq = 0, connected = false;
+  const v = document.getElementById('v');
+  pc.ontrack = (e) => { v.srcObject = new MediaStream([e.track]); };
+  pc.onconnectionstatechange = () => { log({ev: 'state', state: pc.connectionState}); if (pc.connectionState === 'connected') connected = true; };
+  const c = document.getElementById('c'), ctx = c.getContext('2d', {willReadFrequently: true});
+  const onFrame = (now, meta) => {
+    frames++;
+    if (!tFirst) { tFirst = performance.now(); log({ev: 'first_frame', ttff_from_answer_ms: Math.round(tFirst - tSrd), ttff_from_load_ms: Math.round(tFirst - t0), w: meta.width, h: meta.height}); }
+    if (q.dump === '1') {
+      c.width = meta.width; c.height = meta.height; ctx.drawImage(v, 0, 0);
+      const s = seq++;
+      c.toBlob(b => fetch(`/frame?name=${name}&seq=${s}`, {method: 'POST', body: b}), 'image/png');
+    }
+    v.requestVideoFrameCallback(onFrame);
+  };
+  v.requestVideoFrameCallback(onFrame);
+
+  await pc.setLocalDescription(await pc.createOffer());
+  await Promise.race([sleep(3000), new Promise(r => { pc.onicegatheringstatechange = () => pc.iceGatheringState === 'complete' && r(); })]);
+  await fetch('/offer?room=' + q.room, {method: 'POST', body: JSON.stringify(pc.localDescription)});
+  log({ev: 'offer_posted'});
+  let ans;
+  for (;;) { const r = await fetch('/answer?room=' + q.room); if (r.status === 200) { ans = await r.json(); break; } await sleep(100); }
+  tSrd = performance.now();
+  await pc.setRemoteDescription(ans.answer);
+  log({ev: 'answer_applied'});
+
+  const tEnd = performance.now() + secs * 1000;
+  while (performance.now() < tEnd) {
+    await sleep(1000);
+    const st = await pc.getStats();
+    const rec = {ev: 'stats', rvfc_frames: frames, state: pc.connectionState};
+    let pairId;
+    st.forEach(s => {
+      if (s.type === 'inbound-rtp' && s.kind === 'video') Object.assign(rec, {framesDecoded: s.framesDecoded, framesDropped: s.framesDropped, framesReceived: s.framesReceived, jitter: s.jitter, packetsLost: s.packetsLost, packetsReceived: s.packetsReceived, bytesReceived: s.bytesReceived, frameWidth: s.frameWidth, frameHeight: s.frameHeight, decoderImplementation: s.decoderImplementation, codecId: s.codecId, keyFramesDecoded: s.keyFramesDecoded});
+      if (s.type === 'transport' && s.selectedCandidatePairId) pairId = s.selectedCandidatePairId;
+      if (!pairId && s.type === 'candidate-pair' && s.nominated && s.state === 'succeeded') pairId = s.id;
+    });
+    if (rec.codecId && st.get(rec.codecId)) rec.mimeType = st.get(rec.codecId).mimeType;
+    const pair = pairId && st.get(pairId);
+    if (pair) {
+      const l = st.get(pair.localCandidateId), r = st.get(pair.remoteCandidateId);
+      Object.assign(rec, {rtt: pair.currentRoundTripTime, local_type: l && l.candidateType, local_proto: l && l.protocol, relay_proto: l && l.relayProtocol, remote_type: r && r.candidateType, remote_addr: r && (r.address || r.ip) + ':' + r.port});
+    }
+    log(rec); out(JSON.stringify(rec));
+  }
+  log({ev: 'done', connected, rvfc_frames: frames, ttff_from_answer_ms: tFirst ? Math.round(tFirst - tSrd) : null});
+  pc.close();
+}
+main().catch(e => log({ev: 'error', error: String(e)}));
+</script>
