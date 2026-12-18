@@ -3,13 +3,13 @@ INFO         | Graphics backend: gfxstream
 DEBUG   | Current emulator version 37.3.10 is the same as the required version 37.3.10.
 INFO         | Found AVD name 'appassist_spike'
 INFO         | Found AVD target architecture: arm64
-INFO         | argv[0]: '/Users/chrischeng/Library/Android/sdk/emulator/emulator'; program directory: '/Users/chrischeng/Library/Android/sdk/emulator'
-INFO         | Found systemPath /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a/
+INFO         | argv[0]: '$HOME/Library/Android/sdk/emulator/emulator'; program directory: '$HOME/Library/Android/sdk/emulator'
+INFO         | Found systemPath $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a/
 DEBUG   | Found target API sdkVersion minor: 1
 
 DEBUG   | autoconfig: -skin 1080x2400
 DEBUG   | autoconfig: -skindir (null)
-DEBUG   | init, loading /Users/chrischeng/Library/Android/sdk/emulator/lib/advancedFeatures.ini
+DEBUG   | init, loading $HOME/Library/Android/sdk/emulator/lib/advancedFeatures.ini
 DEBUG   | FeatureControl::initHostFeatureAndParseDefault: GLPipeChecksum = on
 DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceANGLE = off
 DEBUG   | FeatureControl::initHostFeatureAndParseDefault: ForceSwiftshader = off
@@ -161,16 +161,16 @@ DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: Nfc = off
 DEBUG   | FeatureControl::initGuestFeatureAndParseDefault: XrStatusLed = on
 DEBUG   | FeatureControl::setIfNotOverridenOrGuestDisabled: GLESDynamicVersion is changed to enabled
 DEBUG   | Server flags enabled GLESDynamicVersion
-DEBUG   | autoconfig: -kernel /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
+DEBUG   | autoconfig: -kernel $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
 DEBUG   | Target arch = 'arm64'
 DEBUG   | Auto-detect: Kernel image requires new device naming scheme.
 DEBUG   | Auto-detect: Kernel does support YAFFS2 partitions.
-DEBUG   | autoconfig: -ramdisk /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
-DEBUG   | Using initial system image: /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
-DEBUG   | Using initial vendor image: /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
-DEBUG   | autoconfig: -data /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
+DEBUG   | autoconfig: -ramdisk $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
+DEBUG   | Using initial system image: $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
+DEBUG   | Using initial vendor image: $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
+DEBUG   | autoconfig: -data $HOME/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
 DEBUG   | autoconfig: -initdata (null)
-DEBUG   | autoconfig: -cache /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img
+DEBUG   | autoconfig: -cache $HOME/.android/avd/../avd/appassist_spike.avd/cache.img
 DEBUG   | Physical RAM size: 4096MB
 DEBUG   | VM heap size 228MB is below hardware specified minimum of 576MB,setting it to that value
 DEBUG   | System image is read only
@@ -189,7 +189,7 @@ DEBUG   | Crash dump message: 'emuglConfig_init: GPU emulation enabled using Vul
 DEBUG   | Crash dump message: 'Deciding if GLDirectMem/Vulkan should be enabled. Selected GLES renderer: Angle Indirect Selected Vulkan renderer: Lavapipe API level: 3 '
 DEBUG   | Crash dump message: 'Host GPU selected, not enabling Vulkan because API level is < 29.'
 DEBUG   | GPU emulation enabled using Vulkan:'lavapipe' GLES:'swangle' modes
-DEBUG   | Adding to the library search path: /Users/chrischeng/Library/Android/sdk/emulator/lib64/gles_angle
+DEBUG   | Adding to the library search path: $HOME/Library/Android/sdk/emulator/lib64/gles_angle
 
 INFO         | Checking system compatibility:
 INFO         |   Checking: hasSufficientDiskSpace
@@ -212,16 +212,16 @@ DEBUG   | Uwb requested by user
 DEBUG   | Bluetooth requested by guest
 DEBUG   | started modem simulator host server at port: 53782
 DEBUG   |  no root specified: 
-DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
-DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Path:$HOME/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Path:$HOME/Library/Android/sdk/platform-tools/adb protocol version: 41
 DEBUG   | Found: 2 adb executables
-DEBUG   | Adb: /Users/chrischeng/Library/Android/sdk/platform-tools/adb
-DEBUG   | Adb: /Users/chrischeng/Library/Android/sdk/platform-tools/adb
-DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
-DEBUG   | Path:/Users/chrischeng/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Adb: $HOME/Library/Android/sdk/platform-tools/adb
+DEBUG   | Adb: $HOME/Library/Android/sdk/platform-tools/adb
+DEBUG   | Path:$HOME/Library/Android/sdk/platform-tools/adb protocol version: 41
+DEBUG   | Path:$HOME/Library/Android/sdk/platform-tools/adb protocol version: 41
 DEBUG   | emulator_window_framebuffer_create: 1080x2400
 
-INFO         | Storing crashdata in: /tmp/android-chrischeng/emu-crash-37.3.10.db, detection is enabled for process: 14119
+INFO         | Storing crashdata in: /tmp/android-USER/emu-crash-37.3.10.db, detection is enabled for process: 14119
 INFO         | Initializing gfxstream backend
 INFO         | startOpenglesRendererImpl: gpu info
 INFO         | 
@@ -307,7 +307,7 @@ DEBUG   | Renderer initialized successfully
 VERBOSE | Created RenderThread. Active RenderThreads: 1
 INFO         | Setting vsync to 60 hz
 DEBUG   | CMD_SET_VSYNC_HZ
-INFO         | Sending adb public key [QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown]
+INFO         | Sending adb public key [QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= USER@unknown]
 INFO         | Userspace boot properties:
 INFO         |   androidboot.boot_devices=a003600.virtio_mmio
 INFO         |   androidboot.dalvik.vm.heapsize=576m
@@ -317,7 +317,7 @@ INFO         |   androidboot.hardware.gltransport=pipe
 INFO         |   androidboot.logcat=*:V
 INFO         |   androidboot.opengles.version=196609
 INFO         |   androidboot.qemu=1
-INFO         |   androidboot.qemu.adb.pubkey=QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= USER@unknown
 INFO         |   androidboot.qemu.avd_name=appassist_spike
 INFO         |   androidboot.qemu.camera_hq_edge_processing=0
 INFO         |   androidboot.qemu.cpuvulkan.version=4202496
@@ -343,7 +343,7 @@ INFO         |   androidboot.hardware.gltransport="pipe"
 INFO         |   androidboot.logcat="*:V"
 INFO         |   androidboot.opengles.version="196609"
 INFO         |   androidboot.qemu="1"
-INFO         |   androidboot.qemu.adb.pubkey="QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= chrischeng@unknown"
+INFO         |   androidboot.qemu.adb.pubkey="QAAAAIPqEe3Vy7ZGNXYvT1URhBdjQM6tKlkc8PYO4QO90ZNlFMINDP/BKtIlA8lI33ow6FEmaNHwdlob8O/Yc7iFtB4lSrOAPvqetn8HLmMcxFhsvF7mC1345fRRP0wCvfC9N3QA0q8L6vEhrNH8oh7uMF+smmFb46XZanEgpYjN4V+QK9mYftldM1pFATePDI7YCp+Y7HtTctlF1dtXkwGg9CGP+0C6Mq9I7sgsjaKBgigQNY/vKhDKP01LzNEaUJiqh5maNdAtWG758kT+vhyaPrxRXJbMmHR9sqCysj/ySZ9qYp+lSobV/S6U8EG4etIWURhpCUk/+YR5c2mDSqSynjSCNvb2UuEgC9wym8FtfWsjJU0Lh4ZvbcR1MN3FpYn9IE1mWN1C5Jn3AyPIcs3vY2kPFWtdefeX4IPm7l1lPrQwtvfm75wKLBWlJxlEpbJRH0e4IhitJyDkkWEATc3ioOtsyoHd6ZyWMSt1RF77PBsa3ppatPDPBZSoSq6TJz0Nl+MnUfhXX2v88AM5Jc8C93F06vonZopffsxlL5nP9Hpy04eVeLoZdwOZgIAG2F95B6ybI+rSAnslo7Qur3o6u2MPcToKIKGKLTZBzsTCgmsvBOGXamdt6rUHv5+x17zKoDHa5+N2GIJNvE+R5QPfJXZ2vNMHxQkvKxjQaUhrjNQzT1EzFgEAAQA= USER@unknown"
 INFO         |   androidboot.qemu.avd_name="appassist_spike"
 INFO         |   androidboot.qemu.camera_hq_edge_processing="0"
 INFO         |   androidboot.qemu.cpuvulkan.version="4202496"
@@ -389,7 +389,7 @@ INFO         | 	hw.audioInput = true
 INFO         | 	hw.audioOutput = true
 INFO         | 	hw.sdCard = true
 INFO         | 	disk.cachePartition = true
-INFO         | 	disk.cachePartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img
+INFO         | 	disk.cachePartition.path = $HOME/.android/avd/../avd/appassist_spike.avd/cache.img
 INFO         | 	disk.cachePartition.size = 66m
 INFO         | 	test.quitAfterBootTimeOut = -1
 INFO         | 	test.delayAdbTillBootComplete = 0
@@ -474,17 +474,17 @@ INFO         | 	hw.sensors.wrist_tilt = false
 INFO         | 	hw.sensors.heading = false
 INFO         | 	hw.useext4 = true
 INFO         | 	hw.device.name = pixel_6
-INFO         | 	kernel.path = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
+INFO         | 	kernel.path = $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu
 INFO         | 	kernel.newDeviceNaming = yes
 INFO         | 	kernel.supportsYaffs2 = yes
-INFO         | 	disk.ramdisk.path = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
-INFO         | 	disk.systemPartition.initPath = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
+INFO         | 	disk.ramdisk.path = $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//ramdisk.img
+INFO         | 	disk.systemPartition.initPath = $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//system.img
 INFO         | 	disk.systemPartition.size = 2279m
-INFO         | 	disk.vendorPartition.initPath = /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
+INFO         | 	disk.vendorPartition.initPath = $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img
 INFO         | 	disk.vendorPartition.size = 800m
-INFO         | 	disk.dataPartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
+INFO         | 	disk.dataPartition.path = $HOME/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img
 INFO         | 	disk.dataPartition.size = 6g
-INFO         | 	disk.encryptionKeyPartition.path = /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img
+INFO         | 	disk.encryptionKeyPartition.path = $HOME/.android/avd/../avd/appassist_spike.avd/encryptionkey.img
 INFO         | 	PlayStore.enabled = false
 INFO         | 	avd.name = appassist_spike
 INFO         | 	avd.id = appassist_spike
@@ -493,13 +493,13 @@ INFO         | 	userdata.useQcow2 = false
 INFO         | 	firstboot.bootFromDownloadableSnapshot = true
 INFO         | 	firstboot.bootFromLocalSnapshot = true
 INFO         | 	firstboot.saveToLocalSnapshot = true
-INFO         | 	android.sdk.root = /Users/chrischeng/Library/Android/sdk
-INFO         | 	android.avd.home = /Users/chrischeng/.android/avd
+INFO         | 	android.sdk.root = $HOME/Library/Android/sdk
+INFO         | 	android.avd.home = $HOME/.android/avd
 INFO         | 	environment.width = 0
 INFO         | 	environment.height = 0
 INFO         | .
 INFO         | QEMU options list:
-INFO         | 	 argv[00] = "/Users/chrischeng/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless"
+INFO         | 	 argv[00] = "$HOME/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless"
 INFO         | 	 argv[01] = "-dns-server"
 INFO         | 	 argv[02] = "192.168.100.1"
 INFO         | 	 argv[03] = "-no-audio"
@@ -519,27 +519,27 @@ INFO         | 	 argv[16] = "-lcd-density"
 INFO         | 	 argv[17] = "420"
 INFO         | 	 argv[18] = "-nodefaults"
 INFO         | 	 argv[19] = "-kernel"
-INFO         | 	 argv[20] = "/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu"
+INFO         | 	 argv[20] = "$HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu"
 INFO         | 	 argv[21] = "-initrd"
-INFO         | 	 argv[22] = "/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/initrd"
+INFO         | 	 argv[22] = "$HOME/.android/avd/../avd/appassist_spike.avd/initrd"
 INFO         | 	 argv[23] = "-drive"
-INFO         | 	 argv[24] = "if=none,index=0,id=vendor,file=/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only"
+INFO         | 	 argv[24] = "if=none,index=0,id=vendor,file=$HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only"
 INFO         | 	 argv[25] = "-device"
 INFO         | 	 argv[26] = "virtio-blk-device,drive=vendor"
 INFO         | 	 argv[27] = "-drive"
-INFO         | 	 argv[28] = "if=none,index=1,id=encrypt,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[28] = "if=none,index=1,id=encrypt,file=$HOME/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
 INFO         | 	 argv[29] = "-device"
 INFO         | 	 argv[30] = "virtio-blk-device,drive=encrypt"
 INFO         | 	 argv[31] = "-drive"
-INFO         | 	 argv[32] = "if=none,index=2,id=userdata,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[32] = "if=none,index=2,id=userdata,file=$HOME/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
 INFO         | 	 argv[33] = "-device"
 INFO         | 	 argv[34] = "virtio-blk-device,drive=userdata"
 INFO         | 	 argv[35] = "-drive"
-INFO         | 	 argv[36] = "if=none,index=3,id=cache,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[36] = "if=none,index=3,id=cache,file=$HOME/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
 INFO         | 	 argv[37] = "-device"
 INFO         | 	 argv[38] = "virtio-blk-device,drive=cache"
 INFO         | 	 argv[39] = "-drive"
-INFO         | 	 argv[40] = "if=none,index=4,id=system,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[40] = "if=none,index=4,id=system,file=$HOME/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
 INFO         | 	 argv[41] = "-device"
 INFO         | 	 argv[42] = "virtio-blk-device,drive=system"
 INFO         | 	 argv[43] = "-netdev"
@@ -580,14 +580,14 @@ INFO         | 	 argv[77] = "virtio-wifi-pci,netdev=virtio-wifi"
 INFO         | 	 argv[78] = "-device"
 INFO         | 	 argv[79] = "virtio-vsock-pci,guest-cid=77"
 INFO         | 	 argv[80] = "-L"
-INFO         | 	 argv[81] = "/Users/chrischeng/Library/Android/sdk/emulator/lib/pc-bios"
+INFO         | 	 argv[81] = "$HOME/Library/Android/sdk/emulator/lib/pc-bios"
 INFO         | 	 argv[82] = "-soundhw"
 INFO         | 	 argv[83] = "virtio-snd-pci"
 INFO         | 	 argv[84] = "-append"
 INFO         | 	 argv[85] = "8250.nr_uarts=1 no_timer_check keep_bootcon earlyprintk=ttyAMA0 console=0 cma=296M@0-4G mac80211_hwsim.radios=1 loop.max_part=7 printk.devkmsg=on bootconfig"
 INFO         | 	 argv[86] = "-android-hw"
-INFO         | 	 argv[87] = "/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini"
-INFO         | Concatenated QEMU options: /Users/chrischeng/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless -dns-server 192.168.100.1 -no-audio -serial null -android-ports 5566,5567 -cpu cortex-a53 -machine type=virt -smp cores=4 -m 4096 -lcd-density 420 -nodefaults -kernel /Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu -initrd /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/initrd -drive if=none,index=0,id=vendor,file=/Users/chrischeng/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only -device virtio-blk-device,drive=vendor -drive if=none,index=1,id=encrypt,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=encrypt -drive if=none,index=2,id=userdata,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=userdata -drive if=none,index=3,id=cache,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=cache -drive if=none,index=4,id=system,file=/Users/chrischeng/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=system -netdev user,id=mynet -device virtio-net-device,netdev=mynet -chardev null,id=forhvc0 -chardev null,id=forhvc1 -device virtio-serial-pci,ioeventfd=off -device virtconsole,chardev=forhvc0 -device virtconsole,chardev=forhvc1 -chardev netsim,id=uwb -device virtconsole,chardev=uwb,name=uwb -chardev netsim,id=bluetooth -device virtserialport,chardev=bluetooth,name=bluetooth -device virtio-serial,ioeventfd=off -chardev socket,port=53781,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem -device virtserialport,chardev=modem,name=modem -device virtio-rng-device -show-cursor -netdev user,id=virtio-wifi,dhcpstart=10.0.2.16 -device virtio-wifi-pci,netdev=virtio-wifi -device virtio-vsock-pci,guest-cid=77 -L /Users/chrischeng/Library/Android/sdk/emulator/lib/pc-bios -soundhw virtio-snd-pci -append '8250.nr_uarts=1 no_timer_check keep_bootcon earlyprintk=ttyAMA0 console=0 cma=296M@0-4G mac80211_hwsim.radios=1 loop.max_part=7 printk.devkmsg=on bootconfig' -android-hw /Users/chrischeng/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini
+INFO         | 	 argv[87] = "$HOME/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini"
+INFO         | Concatenated QEMU options: $HOME/Library/Android/sdk/emulator/qemu/darwin-aarch64/qemu-system-aarch64-headless -dns-server 192.168.100.1 -no-audio -serial null -android-ports 5566,5567 -cpu cortex-a53 -machine type=virt -smp cores=4 -m 4096 -lcd-density 420 -nodefaults -kernel $HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//kernel-ranchu -initrd $HOME/.android/avd/../avd/appassist_spike.avd/initrd -drive if=none,index=0,id=vendor,file=$HOME/Library/Android/sdk/system-images/android-36.1/google_apis_playstore/arm64-v8a//vendor.img,read-only -device virtio-blk-device,drive=vendor -drive if=none,index=1,id=encrypt,file=$HOME/.android/avd/../avd/appassist_spike.avd/encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=encrypt -drive if=none,index=2,id=userdata,file=$HOME/.android/avd/../avd/appassist_spike.avd/userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=userdata -drive if=none,index=3,id=cache,file=$HOME/.android/avd/../avd/appassist_spike.avd/cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=cache -drive if=none,index=4,id=system,file=$HOME/.android/avd/../avd/appassist_spike.avd/system.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-device,drive=system -netdev user,id=mynet -device virtio-net-device,netdev=mynet -chardev null,id=forhvc0 -chardev null,id=forhvc1 -device virtio-serial-pci,ioeventfd=off -device virtconsole,chardev=forhvc0 -device virtconsole,chardev=forhvc1 -chardev netsim,id=uwb -device virtconsole,chardev=uwb,name=uwb -chardev netsim,id=bluetooth -device virtserialport,chardev=bluetooth,name=bluetooth -device virtio-serial,ioeventfd=off -chardev socket,port=53781,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem -device virtserialport,chardev=modem,name=modem -device virtio-rng-device -show-cursor -netdev user,id=virtio-wifi,dhcpstart=10.0.2.16 -device virtio-wifi-pci,netdev=virtio-wifi -device virtio-vsock-pci,guest-cid=77 -L $HOME/Library/Android/sdk/emulator/lib/pc-bios -soundhw virtio-snd-pci -append '8250.nr_uarts=1 no_timer_check keep_bootcon earlyprintk=ttyAMA0 console=0 cma=296M@0-4G mac80211_hwsim.radios=1 loop.max_part=7 printk.devkmsg=on bootconfig' -android-hw $HOME/.android/avd/../avd/appassist_spike.avd/hardware-qemu.ini
 DEBUG   | Android qemu version 37.3.10.0 (build_id 16970787) (CL:N/A)
 DEBUG   | Starting QEMU main loop
 DEBUG   | registered 'boot-properties' qemud service

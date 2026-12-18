@@ -149,7 +149,7 @@
    Compiling ndk v0.9.0
    Compiling rtc v0.21.4
    Compiling webrtc v0.21.4
-   Compiling native v0.1.0 (/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native)
+   Compiling native v0.1.0 ($HOME/orca/workspaces/appassist/porgy/spike/native)
     Finished `release` profile [optimized] target(s) in 46.89s
     Building armeabi-v7a (armv7-linux-androideabi)
    Compiling stable_deref_trait v1.2.1
@@ -298,5 +298,5 @@
    Compiling ndk v0.9.0
    Compiling serde_json v1.0.157
    Compiling webrtc v0.21.4
-   Compiling native v0.1.0 (/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native)
+   Compiling native v0.1.0 ($HOME/orca/workspaces/appassist/porgy/spike/native)
     Finished `release` profile [optimized] target(s) in 27.27s

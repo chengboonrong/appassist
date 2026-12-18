@@ -4,7 +4,7 @@
 # usage: decoded_run.sh <runs_dir/run_name> [max_frames]
 run=$1; max=${2:-10000}; name=dec_$(basename $run)
 IP=192.168.100.146; SIG=http://$IP:8088
-H=/Users/chrischeng/orca/workspaces/appassist/porgy/spike
+H=$HOME/orca/workspaces/appassist/porgy/spike
 mkdir -p /tmp/spike/dec
 ls $run/frames/*.png | head -$max > /tmp/spike/dec/$name.list
 n=$(wc -l < /tmp/spike/dec/$name.list | tr -d ' ')

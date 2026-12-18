@@ -7,7 +7,7 @@ ext=h264; [ $codec = vp8 ] && ext=ivf
 q="room=$room&name=$name&secs=$secs&codec=$codec$extra"
 case $np in udp) q="$q&policy=relay&turn=turn:$IP:3478?transport=udp";; tcp) q="$q&policy=relay&turn=turn:$IP:3478?transport=tcp";; esac
 url="$SIG/receiver.html?$(python3 -c 'import sys,urllib.parse;print(sys.argv[1].replace("?transport","%3Ftransport"))' "$q")"
-SND=/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native/target/release/sender
+SND=$HOME/orca/workspaces/appassist/porgy/spike/native/target/release/sender
 mkdir -p /tmp/spike/t9/logs
 $SND $stack $codec /tmp/spike/media/testsrc_576x1280_10fps.$ext $SIG $room $IP 10 $((secs+15)) > /tmp/spike/t9/logs/$name.sender.log 2>&1 &
 spid=$!

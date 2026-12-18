@@ -132,5 +132,35 @@ def stages(d):
     print(open(out).read(), "->", out)
 
 
+def mask(d):
+    """T4/T13 summary over results/desktop_mask/<renderer>/<run>/ and results/decoded/<run>/."""
+    rows = []
+    for run in sorted(glob.glob(os.path.join(d, "desktop_mask", "*", "*")) + glob.glob(os.path.join(d, "decoded", "dec_*"))):
+        scan = os.path.join(run, "scan.csv")
+        if not os.path.exists(scan):
+            continue
+        sc = read_csv(scan)
+        r = {"set": os.path.basename(os.path.dirname(run)), "run": os.path.basename(run), "scanned_frames": len(sc),
+             "leaks_ncc": sum(int(x["leak"]) for x in sc), "suspects_colour": sum(int(x["suspect"]) for x in sc),
+             "measured": "", "holds": "", "hold_pct": "", "hold_reasons": "", "sink_replaced": ""}
+        cap = os.path.join(run, "capture.csv")
+        if os.path.exists(cap):
+            m = [x for x in read_csv(cap) if x["measuring"] == "1"]
+            h = collections.Counter(x["hold"] for x in m if x["hold"])
+            r.update(measured=len(m), holds=sum(h.values()), hold_pct=round(100 * sum(h.values()) / len(m), 2),
+                     hold_reasons=" ".join(f"{k}={v}" for k, v in sorted(h.items())))
+            last = open(os.path.join(run, "sink.csv")).read().strip().splitlines()[-1]
+            r["sink_replaced"] = last.split("=")[-1] if last.startswith("# replaced") else ""
+        rows.append(r)
+    out = os.path.join(d, "mask_summary.csv")
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    for r in rows:
+        print(",".join(str(v) for v in r.values()))
+    print("->", out)
+
+
 if __name__ == "__main__":
-    {"desktop": desktop, "t9": t9, "stages": stages}[sys.argv[1]](sys.argv[2])
+    {"desktop": desktop, "t9": t9, "stages": stages, "mask": mask}[sys.argv[1]](sys.argv[2])

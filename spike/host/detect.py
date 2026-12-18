@@ -16,6 +16,8 @@ import cv2
 import numpy as np
 
 NCC = 0.8
+if os.environ.get("CV_THREADS"):
+    cv2.setNumThreads(int(os.environ["CV_THREADS"]))  # 0 = sequential; keeps scans from disturbing live runs
 MIN_PX = 30
 
 

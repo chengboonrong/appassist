@@ -1,0 +1,13 @@
+runs 24 pass 24
+stack s0m n 12 ttff_from_answer_ms median 182 max 324
+stack wrtc n 12 ttff_from_answer_ms median 226 max 287
+browser chrome n 12 ttff_from_answer_ms median 220 max 287
+browser firefox n 12 ttff_from_answer_ms median 239 max 324
+path direct n 8 ttff_from_answer_ms median 69 max 287
+path tcp n 8 ttff_from_answer_ms median 246 max 324
+path udp n 8 ttff_from_answer_ms median 220 max 298
+codec h264 n 12 ttff_from_answer_ms median 226 max 324
+codec vp8 n 12 ttff_from_answer_ms median 220 max 258
+framesDecoded min/max 195 207
+framesDropped values ['0'] packetsLost values ['0']
+received kbps min/median/max 284.3 306.1 307.7

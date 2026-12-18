@@ -1,0 +1,5 @@
+2026-12-18 19:50:35.970 spike_app[97531:8914711] Running with merged UI and platform thread. Experimental.
+flutter: The Dart VM service is listening on http://127.0.0.1:55480/nCRPuHiEU1c=/
+flutter: [spike] native init rc=0
+flutter: [spike] measuring
+flutter: [spike] done {frames_measured: 10454, dropped_ticks: 0, holds: 5, secs: 690}

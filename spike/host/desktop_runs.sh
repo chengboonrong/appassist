@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Runs the macOS-desktop spike batches. Usage: desktop_runs.sh perf|mask|control
-APP=${APP:-/Users/chrischeng/orca/workspaces/appassist/porgy/spike/app/build/macos/Build/Products/Profile/spike_app.app/Contents/MacOS/spike_app}
-export SPIKE_LIB=${SPIKE_LIB:-/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native/target/release/libaaspike.dylib}
+APP=${APP:-$HOME/orca/workspaces/appassist/porgy/spike/app/build/macos/Build/Products/Profile/spike_app.app/Contents/MacOS/spike_app}
+export SPIKE_LIB=${SPIKE_LIB:-$HOME/orca/workspaces/appassist/porgy/spike/native/target/release/libaaspike.dylib}
 export SPIKE_OUT=${SPIKE_OUT:-/tmp/spike/runs}
 run() { # run <name> <query>
   [ -f $SPIKE_OUT/$1/DONE ] && return

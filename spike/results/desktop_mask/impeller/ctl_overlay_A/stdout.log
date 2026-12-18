@@ -1,0 +1,7 @@
+sandbox_extension_issue_file_to_process failed for /tmp/spike/impeller_app/spike_app.app: 1 (Operation not permitted)
+2026-12-18 20:15:16.146 spike_app[11182:8969474] Running with merged UI and platform thread. Experimental.
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_metal_impeller.mm(51)] Using the Impeller rendering backend (Metal).
+flutter: The Dart VM service is listening on http://127.0.0.1:63843/qlrJMZXXfsM=/
+flutter: [spike] native init rc=0
+flutter: [spike] measuring
+flutter: [spike] done {frames_measured: 303, dropped_ticks: 0, holds: 0, secs: 20}

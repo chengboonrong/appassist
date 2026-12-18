@@ -1,0 +1,45 @@
+18:23:32 s1_static_form_none_r1 rc=0
+18:24:43 s2_static_form_A_10_r1 rc=0
+18:25:56 s2_static_form_A_15_r1 rc=0
+18:27:07 s2_static_form_B_10_r1 rc=0
+18:28:17 s2_static_form_B_15_r1 rc=0
+18:29:27 s1_scroll_list_none_r1 rc=0
+18:30:37 s2_scroll_list_A_10_r1 rc=0
+18:31:48 s2_scroll_list_A_15_r1 rc=0
+18:32:58 s2_scroll_list_B_10_r1 rc=0
+18:34:08 s2_scroll_list_B_15_r1 rc=0
+18:35:18 s1_static_form_none_r2 rc=0
+18:36:29 s2_static_form_A_10_r2 rc=0
+18:37:39 s2_static_form_A_15_r2 rc=0
+18:38:49 s2_static_form_B_10_r2 rc=0
+18:40:00 s2_static_form_B_15_r2 rc=0
+18:41:10 s1_scroll_list_none_r2 rc=0
+18:42:20 s2_scroll_list_A_10_r2 rc=0
+18:43:30 s2_scroll_list_A_15_r2 rc=0
+18:44:41 s2_scroll_list_B_10_r2 rc=0
+18:45:51 s2_scroll_list_B_15_r2 rc=0
+18:47:01 s1_static_form_none_r3 rc=0
+18:48:12 s2_static_form_A_10_r3 rc=0
+18:49:22 s2_static_form_A_15_r3 rc=0
+18:50:32 s2_static_form_B_10_r3 rc=0
+18:51:42 s2_static_form_B_15_r3 rc=0
+18:52:53 s1_scroll_list_none_r3 rc=0
+18:54:03 s2_scroll_list_A_10_r3 rc=0
+18:55:13 s2_scroll_list_A_15_r3 rc=0
+18:56:24 s2_scroll_list_B_10_r3 rc=0
+18:57:34 s2_scroll_list_B_15_r3 rc=0
+18:57:34 batch perf done
+19:02:23 ctl_secret_canary_A rc=0
+19:02:45 ctl_secret_canary_B rc=0
+19:03:08 ctl_nav_race_A rc=0
+19:03:30 ctl_nav_race_B rc=0
+19:03:52 ctl_overlay_A rc=0
+19:04:14 ctl_overlay_B rc=0
+19:04:14 batch control done
+19:15:50 s3_secret_canary_A rc=0
+19:27:25 s3_secret_canary_B rc=0
+19:39:00 s3_nav_race_A rc=0
+19:50:35 s3_nav_race_B rc=0
+20:02:11 s3_overlay_A rc=0
+20:13:46 s3_overlay_B rc=0
+20:13:46 batch mask done

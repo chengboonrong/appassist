@@ -1,0 +1,12 @@
+frames=10526 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_secret_canary_A.csv
+frames=333 leaks_ncc>=0.8=300 suspects_colour=314 -> /tmp/spike/runs/scan_ctl_nav_race_A.csv
+frames=332 leaks_ncc>=0.8=301 suspects_colour=312 -> /tmp/spike/runs/scan_ctl_nav_race_B.csv
+frames=332 leaks_ncc>=0.8=238 suspects_colour=332 -> /tmp/spike/runs/scan_ctl_overlay_A.csv
+frames=333 leaks_ncc>=0.8=236 suspects_colour=332 -> /tmp/spike/runs/scan_ctl_overlay_B.csv
+frames=332 leaks_ncc>=0.8=332 suspects_colour=332 -> /tmp/spike/runs/scan_ctl_secret_canary_A.csv
+frames=333 leaks_ncc>=0.8=333 suspects_colour=333 -> /tmp/spike/runs/scan_ctl_secret_canary_B.csv
+frames=10529 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_secret_canary_B.csv
+frames=10530 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_nav_race_A.csv
+frames=10530 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_nav_race_B.csv
+frames=10529 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_overlay_A.csv
+frames=10530 leaks_ncc>=0.8=0 suspects_colour=0 -> /tmp/spike/runs/scan_s3_overlay_B.csv

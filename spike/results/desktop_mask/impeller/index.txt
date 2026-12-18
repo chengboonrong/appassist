@@ -1,0 +1,14 @@
+20:14:09 ctl_secret_canary_A rc=0
+20:14:31 ctl_secret_canary_B rc=0
+20:14:53 ctl_nav_race_A rc=0
+20:15:15 ctl_nav_race_B rc=0
+20:15:38 ctl_overlay_A rc=0
+20:16:00 ctl_overlay_B rc=0
+20:16:00 batch control done
+20:19:25 s3_secret_canary_A rc=0
+20:22:50 s3_secret_canary_B rc=0
+20:26:16 s3_nav_race_A rc=0
+20:29:41 s3_nav_race_B rc=0
+20:33:06 s3_overlay_A rc=0
+20:36:31 s3_overlay_B rc=0
+20:36:31 batch mask done

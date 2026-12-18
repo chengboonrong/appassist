@@ -1,0 +1,419 @@
+2026-12-18T18:05:01.165+0800 INFO log file opened: /tmp/spike/turn.log
+2026-12-18T18:05:01.165+0800 INFO Listener address to use: 192.168.100.146
+2026-12-18T18:05:01.165+0800 INFO Relay address to use: 192.168.100.146
+2026-12-18T18:05:01.165+0800 WARNING Bad configuration format: no-dtls
+2026-12-18T18:05:01.165+0800 ERROR no-cli option is deprecated, see --cli
+2026-12-18T18:05:01.165+0800 INFO System cpu num is 10
+2026-12-18T18:05:01.165+0800 INFO System enable num is 10
+2026-12-18T18:05:01.165+0800 INFO Configured cpu num is 10
+2026-12-18T18:05:01.166+0800 WARNING Bad configuration format: no-dtls
+2026-12-18T18:05:01.166+0800 INFO Coturn Version Coturn-4.19.2 'Gorst'
+2026-12-18T18:05:01.166+0800 INFO Max number of open files/sockets allowed for this process: 9223372036854775807
+2026-12-18T18:05:01.166+0800 INFO Due to the open files/sockets limitation, max supported number of TURN Sessions possible is: 4611686018427387500 (approximately)
+2026-12-18T18:05:01.166+0800 INFO ==== Show him the instruments, Practical Frost: ====
+2026-12-18T18:05:01.166+0800 INFO OpenSSL compile-time version: OpenSSL 4.1.0 23 Oct 2026 (0x40100000)
+2026-12-18T18:05:01.166+0800 INFO TLS 1.2 supported
+2026-12-18T18:05:01.166+0800 INFO TLS 1.3 supported
+2026-12-18T18:05:01.166+0800 INFO DTLS 1.2 supported
+2026-12-18T18:05:01.166+0800 INFO TURN/STUN ALPN supported
+2026-12-18T18:05:01.166+0800 INFO Third-party authorization (oAuth) supported
+2026-12-18T18:05:01.166+0800 INFO GCM (AEAD) supported
+2026-12-18T18:05:01.166+0800 INFO SQLite supported, default database location is /opt/homebrew/var/db/turndb
+2026-12-18T18:05:01.166+0800 INFO Redis supported
+2026-12-18T18:05:01.166+0800 INFO PostgreSQL supported
+2026-12-18T18:05:01.166+0800 INFO MySQL is not supported
+2026-12-18T18:05:01.166+0800 INFO MongoDB is not supported
+2026-12-18T18:05:01.166+0800 INFO Net Engine: UDP thread per CPU core
+2026-12-18T18:05:01.166+0800 INFO Domain name: 
+2026-12-18T18:05:01.166+0800 INFO Default realm: appassist.local
+2026-12-18T18:05:01.166+0800 WARNING Certificate file not found or not readable: $HOME/orca/workspaces/appassist/porgy/turn_server_cert.pem
+2026-12-18T18:05:01.166+0800 WARNING Private key file not found or not readable: $HOME/orca/workspaces/appassist/porgy/turn_server_pkey.pem
+2026-12-18T18:05:01.166+0800 WARNING Cannot create pid file: /var/run/turnserver.pid
+2026-12-18T18:05:01.167+0800 INFO pid file created: /var/tmp/turnserver.pid
+2026-12-18T18:05:01.168+0800 INFO IO method: kqueue
+2026-12-18T18:05:01.168+0800 INFO RFC5780 disabled! /NAT behavior discovery/
+2026-12-18T18:05:01.168+0800 INFO Wait for relay ports initialization...
+2026-12-18T18:05:01.168+0800 INFO   relay 192.168.100.146 initialization...
+2026-12-18T18:05:01.169+0800 INFO   relay 192.168.100.146 initialization done
+2026-12-18T18:05:01.169+0800 INFO Relay ports initialization done
+2026-12-18T18:05:01.170+0800 INFO Total relay threads: 10
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. TCP listener opened on : 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO IPv4. UDP listener opened on: 192.168.100.146:3478
+2026-12-18T18:05:01.170+0800 INFO Total auth threads: 6
+2026-12-18T18:05:01.171+0800 INFO turnserver compiled without prometheus support
+2026-12-18T18:09:18.776+0800 INFO stateless-nonce: listener fast-path challenge active
+2026-12-18T18:09:18.777+0800 INFO IPv4. Local relay addr: 192.168.100.146:49219
+2026-12-18T18:09:18.777+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000001)
+2026-12-18T18:09:18.777+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:09:18.777+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000001)
+2026-12-18T18:09:18.950+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000001)
+2026-12-18T18:09:18.951+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000001)
+2026-12-18T18:09:19.117+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000001)
+2026-12-18T18:09:19.117+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000001)
+2026-12-18T18:09:37.131+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=92, rb=7891, sp=1959, sb=762598 (session 009000000000000001)
+2026-12-18T18:09:37.131+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1957, rb=754548, sp=88, sb=7336 (session 009000000000000001)
+2026-12-18T18:09:39.070+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000001)
+2026-12-18T18:09:39.070+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000001)
+2026-12-18T18:09:40.072+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=14, rb=1025, sp=314, sb=128764 (session 009000000000000001)
+2026-12-18T18:09:40.072+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=311, rb=127357, sp=12, sb=893 (session 009000000000000001)
+2026-12-18T18:09:40.072+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:56671, reason: allocation timeout (session 009000000000000001)
+2026-12-18T18:09:40.072+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000001)
+2026-12-18T18:09:40.072+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:09:40.072+0800 INFO peer 192.168.100.146 deleted (session 009000000000000001)
+2026-12-18T18:09:51.983+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:59341
+2026-12-18T18:09:51.983+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000002)
+2026-12-18T18:09:51.985+0800 INFO IPv4. Local relay addr: 192.168.100.146:49201
+2026-12-18T18:09:51.985+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000002)
+2026-12-18T18:09:51.985+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:09:51.985+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000002)
+2026-12-18T18:09:52.150+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000002)
+2026-12-18T18:09:52.150+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000002)
+2026-12-18T18:09:52.309+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000002)
+2026-12-18T18:09:52.310+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000002)
+2026-12-18T18:10:10.422+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=89, rb=7691, sp=1962, sb=765580 (session 009000000000000002)
+2026-12-18T18:10:10.422+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1960, rb=755228, sp=85, sb=7131 (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO socket closed remotely: 192.168.100.146:59341 (TCP socket, session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=10, rb=789, sp=206, sb=89040 (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=204, rb=87292, sp=9, sb=677 (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:59341, reason: TCP connection closed by client (callback) (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000002)
+2026-12-18T18:10:12.264+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:10:12.264+0800 INFO peer 192.168.100.146 deleted (session 009000000000000002)
+2026-12-18T18:10:58.334+0800 INFO IPv4. Local relay addr: 192.168.100.146:49194
+2026-12-18T18:10:58.334+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000003)
+2026-12-18T18:10:58.334+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:10:58.334+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000003)
+2026-12-18T18:10:58.512+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000003)
+2026-12-18T18:10:58.512+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000003)
+2026-12-18T18:10:58.695+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000003)
+2026-12-18T18:10:58.695+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000003)
+2026-12-18T18:11:18.636+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000003)
+2026-12-18T18:11:18.637+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000003)
+2026-12-18T18:11:19.638+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=108, rb=9040, sp=840, sb=829183 (session 009000000000000003)
+2026-12-18T18:11:19.638+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=835, rb=825458, sp=102, sb=8354 (session 009000000000000003)
+2026-12-18T18:11:19.638+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:54913, reason: allocation timeout (session 009000000000000003)
+2026-12-18T18:11:19.638+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000003)
+2026-12-18T18:11:19.638+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:11:19.638+0800 INFO peer 192.168.100.146 deleted (session 009000000000000003)
+2026-12-18T18:11:31.590+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:59631
+2026-12-18T18:11:31.590+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000004)
+2026-12-18T18:11:31.590+0800 INFO IPv4. Local relay addr: 192.168.100.146:49181
+2026-12-18T18:11:31.590+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000004)
+2026-12-18T18:11:31.590+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:11:31.590+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000004)
+2026-12-18T18:11:31.756+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000004)
+2026-12-18T18:11:31.756+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000004)
+2026-12-18T18:11:31.877+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000004)
+2026-12-18T18:11:31.877+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO socket closed remotely: 192.168.100.146:59631 (TCP socket, session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=105, rb=8896, sp=806, sb=803156 (session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=802, rb=798166, sp=100, sb=8258 (session 009000000000000004)
+2026-12-18T18:11:51.880+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:59631, reason: TCP connection closed by client (callback) (session 009000000000000004)
+2026-12-18T18:11:51.881+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000004)
+2026-12-18T18:11:51.881+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:11:51.881+0800 INFO peer 192.168.100.146 deleted (session 009000000000000004)
+2026-12-18T18:12:37.886+0800 INFO IPv4. Local relay addr: 192.168.100.146:49234
+2026-12-18T18:12:37.886+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000005)
+2026-12-18T18:12:37.886+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:12:37.886+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000005)
+2026-12-18T18:12:38.053+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000005)
+2026-12-18T18:12:38.053+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000005)
+2026-12-18T18:12:38.054+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000005)
+2026-12-18T18:12:38.054+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000005)
+2026-12-18T18:12:54.861+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=212, rb=14831, sp=1840, sb=753507 (session 009000000000000005)
+2026-12-18T18:12:54.861+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1836, rb=745855, sp=208, sb=14314 (session 009000000000000005)
+2026-12-18T18:12:58.177+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000005)
+2026-12-18T18:12:58.177+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000005)
+2026-12-18T18:12:59.178+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=42, rb=2459, sp=359, sb=154167 (session 009000000000000005)
+2026-12-18T18:12:59.178+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=357, rb=152639, sp=40, sb=2327 (session 009000000000000005)
+2026-12-18T18:12:59.178+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:50518, reason: allocation timeout (session 009000000000000005)
+2026-12-18T18:12:59.178+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000005)
+2026-12-18T18:12:59.178+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:12:59.178+0800 INFO peer 192.168.100.146 deleted (session 009000000000000005)
+2026-12-18T18:13:11.076+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:60879
+2026-12-18T18:13:11.077+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000006)
+2026-12-18T18:13:11.077+0800 INFO IPv4. Local relay addr: 192.168.100.146:49196
+2026-12-18T18:13:11.077+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000006)
+2026-12-18T18:13:11.077+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:13:11.077+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000006)
+2026-12-18T18:13:11.236+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000006)
+2026-12-18T18:13:11.236+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000006)
+2026-12-18T18:13:11.237+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000006)
+2026-12-18T18:13:11.237+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000006)
+2026-12-18T18:13:28.180+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=223, rb=18071, sp=1829, sb=750108 (session 009000000000000006)
+2026-12-18T18:13:28.180+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1826, rb=739735, sp=218, sb=17526 (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO socket closed remotely: 192.168.100.146:60879 (TCP socket, session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=39, rb=2319, sp=337, sb=148616 (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=336, rb=146676, sp=39, sb=2263 (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:60879, reason: TCP connection closed by client (callback) (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000006)
+2026-12-18T18:13:31.339+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:13:31.339+0800 INFO peer 192.168.100.146 deleted (session 009000000000000006)
+2026-12-18T18:14:17.340+0800 INFO IPv4. Local relay addr: 192.168.100.146:49188
+2026-12-18T18:14:17.340+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000007)
+2026-12-18T18:14:17.340+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:14:17.340+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000007)
+2026-12-18T18:14:17.619+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000007)
+2026-12-18T18:14:17.619+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000007)
+2026-12-18T18:14:17.620+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000007)
+2026-12-18T18:14:17.620+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000007)
+2026-12-18T18:14:37.736+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000007)
+2026-12-18T18:14:37.736+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000007)
+2026-12-18T18:14:38.738+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=252, rb=17633, sp=853, sb=819983 (session 009000000000000007)
+2026-12-18T18:14:38.738+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=848, rb=816327, sp=246, sb=17020 (session 009000000000000007)
+2026-12-18T18:14:38.738+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:58426, reason: allocation timeout (session 009000000000000007)
+2026-12-18T18:14:38.738+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000007)
+2026-12-18T18:14:38.738+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:14:38.738+0800 INFO peer 192.168.100.146 deleted (session 009000000000000007)
+2026-12-18T18:14:50.531+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:62960
+2026-12-18T18:14:50.531+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000008)
+2026-12-18T18:14:50.531+0800 INFO IPv4. Local relay addr: 192.168.100.146:49208
+2026-12-18T18:14:50.531+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=600 (session 009000000000000008)
+2026-12-18T18:14:50.531+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:14:50.531+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000008)
+2026-12-18T18:14:50.692+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000008)
+2026-12-18T18:14:50.692+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000008)
+2026-12-18T18:14:50.693+0800 INFO peer 192.168.100.146 lifetime updated: 600 (session 009000000000000008)
+2026-12-18T18:14:50.693+0800 INFO realm <appassist.local> user <spike>: incoming packet CHANNEL_BIND processed, success (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO socket closed remotely: 192.168.100.146:62960 (TCP socket, session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=261, rb=19489, sp=849, sb=817368 (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=845, rb=813453, sp=256, sb=18888 (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:62960, reason: TCP connection closed by client (callback) (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000008)
+2026-12-18T18:15:10.797+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:15:10.797+0800 INFO peer 192.168.100.146 deleted (session 009000000000000008)
+2026-12-18T18:15:57.321+0800 INFO IPv4. Local relay addr: 192.168.100.146:49202
+2026-12-18T18:15:57.321+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000009)
+2026-12-18T18:15:57.321+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:15:57.321+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000009)
+2026-12-18T18:15:57.340+0800 INFO IPv4. Local relay addr: 192.168.100.146:49218
+2026-12-18T18:15:57.340+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000010)
+2026-12-18T18:15:57.340+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:15:57.340+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000010)
+2026-12-18T18:15:57.477+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000009)
+2026-12-18T18:15:57.477+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000009)
+2026-12-18T18:16:15.772+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=81, rb=10256, sp=1968, sb=864932 (session 009000000000000009)
+2026-12-18T18:16:15.772+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1968, rb=775640, sp=79, sb=6527 (session 009000000000000009)
+2026-12-18T18:16:17.491+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000009)
+2026-12-18T18:16:17.491+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000009)
+2026-12-18T18:16:17.492+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000010)
+2026-12-18T18:16:17.492+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000010)
+2026-12-18T18:16:18.494+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=11, rb=1284, sp=287, sb=128904 (session 009000000000000009)
+2026-12-18T18:16:18.494+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=285, rb=115459, sp=10, sb=723 (session 009000000000000009)
+2026-12-18T18:16:18.494+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:56378, reason: allocation timeout (session 009000000000000009)
+2026-12-18T18:16:18.494+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000009)
+2026-12-18T18:16:18.494+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:16:18.494+0800 INFO peer 192.168.100.146 deleted (session 009000000000000009)
+2026-12-18T18:16:18.494+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=248, sp=2, sb=144 (session 009000000000000010)
+2026-12-18T18:16:18.494+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1, rb=104, sp=0, sb=0 (session 009000000000000010)
+2026-12-18T18:16:18.494+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:58977, reason: allocation timeout (session 009000000000000010)
+2026-12-18T18:16:18.494+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000010)
+2026-12-18T18:16:18.494+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:16:30.440+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:64616
+2026-12-18T18:16:30.440+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:64617
+2026-12-18T18:16:30.441+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000011)
+2026-12-18T18:16:30.444+0800 INFO IPv4. Local relay addr: 192.168.100.146:49191
+2026-12-18T18:16:30.444+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000011)
+2026-12-18T18:16:30.444+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:16:30.444+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000011)
+2026-12-18T18:16:30.456+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000012)
+2026-12-18T18:16:30.470+0800 INFO IPv4. Local relay addr: 192.168.100.146:49222
+2026-12-18T18:16:30.470+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000012)
+2026-12-18T18:16:30.470+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:16:30.470+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000012)
+2026-12-18T18:16:30.609+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000011)
+2026-12-18T18:16:30.609+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000011)
+2026-12-18T18:16:48.885+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=87, rb=10852, sp=1963, sb=859604 (session 009000000000000011)
+2026-12-18T18:16:48.885+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1962, rb=771164, sp=84, sb=6859 (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO socket closed remotely: 192.168.100.146:64616 (TCP socket, session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=11, rb=1336, sp=190, sb=89708 (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=189, rb=80030, sp=11, sb=852 (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:64616, reason: TCP connection closed by client (callback) (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:16:50.624+0800 INFO peer 192.168.100.146 deleted (session 009000000000000011)
+2026-12-18T18:16:50.624+0800 INFO socket closed remotely: 192.168.100.146:64617 (TCP socket, session 009000000000000012)
+2026-12-18T18:16:50.624+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=172, sp=2, sb=168 (session 009000000000000012)
+2026-12-18T18:16:50.624+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1, rb=104, sp=0, sb=0 (session 009000000000000012)
+2026-12-18T18:16:50.624+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:64617, reason: TCP connection closed by client (callback) (session 009000000000000012)
+2026-12-18T18:16:50.624+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000012)
+2026-12-18T18:16:50.624+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:17:36.662+0800 INFO IPv4. Local relay addr: 192.168.100.146:49197
+2026-12-18T18:17:36.662+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000013)
+2026-12-18T18:17:36.663+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:17:36.663+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000013)
+2026-12-18T18:17:36.683+0800 INFO IPv4. Local relay addr: 192.168.100.146:49166
+2026-12-18T18:17:36.683+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000014)
+2026-12-18T18:17:36.683+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:17:36.683+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000014)
+2026-12-18T18:17:36.828+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000013)
+2026-12-18T18:17:36.828+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000013)
+2026-12-18T18:17:56.843+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000013)
+2026-12-18T18:17:56.843+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000013)
+2026-12-18T18:17:56.843+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000014)
+2026-12-18T18:17:56.843+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000014)
+2026-12-18T18:17:57.844+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=44, rb=5396, sp=833, sb=867184 (session 009000000000000013)
+2026-12-18T18:17:57.844+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=831, rb=830224, sp=41, sb=3218 (session 009000000000000013)
+2026-12-18T18:17:57.844+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:65267, reason: allocation timeout (session 009000000000000013)
+2026-12-18T18:17:57.844+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000013)
+2026-12-18T18:17:57.844+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:17:57.844+0800 INFO peer 192.168.100.146 deleted (session 009000000000000013)
+2026-12-18T18:17:57.844+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=248, sp=2, sb=144 (session 009000000000000014)
+2026-12-18T18:17:57.844+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1, rb=104, sp=0, sb=0 (session 009000000000000014)
+2026-12-18T18:17:57.844+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:53008, reason: allocation timeout (session 009000000000000014)
+2026-12-18T18:17:57.844+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000014)
+2026-12-18T18:17:57.844+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:18:09.802+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:49893
+2026-12-18T18:18:09.803+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:49894
+2026-12-18T18:18:09.803+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000015)
+2026-12-18T18:18:09.807+0800 INFO IPv4. Local relay addr: 192.168.100.146:49250
+2026-12-18T18:18:09.807+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000015)
+2026-12-18T18:18:09.807+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:18:09.807+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000015)
+2026-12-18T18:18:09.819+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000016)
+2026-12-18T18:18:09.832+0800 INFO IPv4. Local relay addr: 192.168.100.146:49184
+2026-12-18T18:18:09.832+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000016)
+2026-12-18T18:18:09.832+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:18:09.832+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000016)
+2026-12-18T18:18:09.953+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000015)
+2026-12-18T18:18:09.953+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO socket closed remotely: 192.168.100.146:49893 (TCP socket, session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=48, rb=5732, sp=795, sb=832364 (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=792, rb=797053, sp=44, sb=3375 (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:49893, reason: TCP connection closed by client (callback) (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:18:29.967+0800 INFO peer 192.168.100.146 deleted (session 009000000000000015)
+2026-12-18T18:18:29.967+0800 INFO socket closed remotely: 192.168.100.146:49894 (TCP socket, session 009000000000000016)
+2026-12-18T18:18:29.967+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=172, sp=2, sb=168 (session 009000000000000016)
+2026-12-18T18:18:29.967+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1, rb=104, sp=0, sb=0 (session 009000000000000016)
+2026-12-18T18:18:29.967+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:49894, reason: TCP connection closed by client (callback) (session 009000000000000016)
+2026-12-18T18:18:29.967+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000016)
+2026-12-18T18:18:29.967+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:19:15.945+0800 INFO IPv4. Local relay addr: 192.168.100.146:49212
+2026-12-18T18:19:15.945+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000017)
+2026-12-18T18:19:15.945+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:19:15.945+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000017)
+2026-12-18T18:19:15.966+0800 INFO IPv4. Local relay addr: 192.168.100.146:49240
+2026-12-18T18:19:15.966+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000018)
+2026-12-18T18:19:15.966+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:19:15.966+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000018)
+2026-12-18T18:19:16.116+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000017)
+2026-12-18T18:19:16.116+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000017)
+2026-12-18T18:19:33.212+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=203, rb=21152, sp=1846, sb=836864 (session 009000000000000017)
+2026-12-18T18:19:33.212+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1846, rb=753746, sp=201, sb=12050 (session 009000000000000017)
+2026-12-18T18:19:36.129+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000017)
+2026-12-18T18:19:36.129+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000017)
+2026-12-18T18:19:36.129+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000018)
+2026-12-18T18:19:36.130+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000018)
+2026-12-18T18:19:37.131+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=36, rb=3500, sp=313, sb=147556 (session 009000000000000017)
+2026-12-18T18:19:37.131+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=311, rb=132324, sp=35, sb=1839 (session 009000000000000017)
+2026-12-18T18:19:37.131+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:50643, reason: allocation timeout (session 009000000000000017)
+2026-12-18T18:19:37.131+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000017)
+2026-12-18T18:19:37.131+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:19:37.131+0800 INFO peer 192.168.100.146 deleted (session 009000000000000017)
+2026-12-18T18:19:37.131+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=248, sp=2, sb=144 (session 009000000000000018)
+2026-12-18T18:19:37.131+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=0, rb=0, sp=0, sb=0 (session 009000000000000018)
+2026-12-18T18:19:37.131+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:53232, reason: allocation timeout (session 009000000000000018)
+2026-12-18T18:19:37.131+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000018)
+2026-12-18T18:19:37.131+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:19:49.134+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:51238
+2026-12-18T18:19:49.135+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000019)
+2026-12-18T18:19:49.135+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:51240
+2026-12-18T18:19:49.159+0800 INFO IPv4. Local relay addr: 192.168.100.146:49254
+2026-12-18T18:19:49.159+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000019)
+2026-12-18T18:19:49.159+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:19:49.159+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000019)
+2026-12-18T18:19:49.160+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000020)
+2026-12-18T18:19:49.161+0800 INFO IPv4. Local relay addr: 192.168.100.146:49232
+2026-12-18T18:19:49.161+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000020)
+2026-12-18T18:19:49.161+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:19:49.161+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000020)
+2026-12-18T18:19:49.274+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000019)
+2026-12-18T18:19:49.274+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000019)
+2026-12-18T18:20:06.470+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=204, rb=21196, sp=1846, sb=835884 (session 009000000000000019)
+2026-12-18T18:20:06.470+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=1845, rb=752800, sp=201, sb=12048 (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO socket closed remotely: 192.168.100.146:51238 (TCP socket, session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=32, rb=3104, sp=301, sb=143580 (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=300, rb=128837, sp=32, sb=1696 (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:51238, reason: TCP connection closed by client (callback) (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:20:09.315+0800 INFO peer 192.168.100.146 deleted (session 009000000000000019)
+2026-12-18T18:20:09.315+0800 INFO socket closed remotely: 192.168.100.146:51240 (TCP socket, session 009000000000000020)
+2026-12-18T18:20:09.315+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=172, sp=2, sb=168 (session 009000000000000020)
+2026-12-18T18:20:09.315+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=0, rb=0, sp=0, sb=0 (session 009000000000000020)
+2026-12-18T18:20:09.315+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:51240, reason: TCP connection closed by client (callback) (session 009000000000000020)
+2026-12-18T18:20:09.315+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000020)
+2026-12-18T18:20:09.315+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:20:59.790+0800 INFO IPv4. Local relay addr: 192.168.100.146:49214
+2026-12-18T18:20:59.790+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000021)
+2026-12-18T18:20:59.790+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:20:59.790+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000021)
+2026-12-18T18:20:59.811+0800 INFO IPv4. Local relay addr: 192.168.100.146:49230
+2026-12-18T18:20:59.811+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000022)
+2026-12-18T18:20:59.811+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:20:59.811+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000022)
+2026-12-18T18:20:59.969+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000021)
+2026-12-18T18:20:59.969+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000021)
+2026-12-18T18:21:20.119+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000021)
+2026-12-18T18:21:20.119+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000021)
+2026-12-18T18:21:20.119+0800 INFO allocation refreshed, realm=<appassist.local>, username=<spike>, lifetime=0 (session 009000000000000022)
+2026-12-18T18:21:20.119+0800 INFO realm <appassist.local> user <spike>: incoming packet REFRESH processed, success (session 009000000000000022)
+2026-12-18T18:21:21.120+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=243, rb=24180, sp=844, sb=853352 (session 009000000000000021)
+2026-12-18T18:21:21.120+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=842, rb=815985, sp=240, sb=13240 (session 009000000000000021)
+2026-12-18T18:21:21.120+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:56606, reason: allocation timeout (session 009000000000000021)
+2026-12-18T18:21:21.120+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000021)
+2026-12-18T18:21:21.120+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:21:21.120+0800 INFO peer 192.168.100.146 deleted (session 009000000000000021)
+2026-12-18T18:21:21.120+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=248, sp=2, sb=144 (session 009000000000000022)
+2026-12-18T18:21:21.120+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=0, rb=0, sp=0, sb=0 (session 009000000000000022)
+2026-12-18T18:21:21.120+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:60532, reason: allocation timeout (session 009000000000000022)
+2026-12-18T18:21:21.120+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000022)
+2026-12-18T18:21:21.120+0800 DEBUG Global turn allocation count decremented, now 0
+2026-12-18T18:21:32.074+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:52801
+2026-12-18T18:21:32.074+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000023)
+2026-12-18T18:21:32.074+0800 INFO IPv4. tcp or tls connected to: 192.168.100.146:52802
+2026-12-18T18:21:32.076+0800 INFO IPv4. Local relay addr: 192.168.100.146:49253
+2026-12-18T18:21:32.076+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000023)
+2026-12-18T18:21:32.076+0800 DEBUG Global turn allocation count incremented, now 1
+2026-12-18T18:21:32.076+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000023)
+2026-12-18T18:21:32.077+0800 INFO realm <appassist.local> user <>: incoming packet message processed, error 401: Unauthorized (session 009000000000000024)
+2026-12-18T18:21:32.079+0800 INFO IPv4. Local relay addr: 192.168.100.146:49164
+2026-12-18T18:21:32.079+0800 INFO allocation new, realm=<appassist.local>, username=<spike>, lifetime=3600 (session 009000000000000024)
+2026-12-18T18:21:32.079+0800 DEBUG Global turn allocation count incremented, now 2
+2026-12-18T18:21:32.079+0800 INFO realm <appassist.local> user <spike>: incoming packet ALLOCATE processed, success (session 009000000000000024)
+2026-12-18T18:21:32.232+0800 INFO peer 192.168.100.146 lifetime updated: 300 (session 009000000000000023)
+2026-12-18T18:21:32.232+0800 INFO realm <appassist.local> user <spike>: incoming packet CREATE_PERMISSION processed, success (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO socket closed remotely: 192.168.100.146:52801 (TCP socket, session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=233, rb=23244, sp=848, sb=859060 (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=846, rb=821489, sp=230, sb=12819 (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:52801, reason: TCP connection closed by client (callback) (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 DEBUG Global turn allocation count decremented, now 1
+2026-12-18T18:21:52.732+0800 INFO peer 192.168.100.146 deleted (session 009000000000000023)
+2026-12-18T18:21:52.732+0800 INFO socket closed remotely: 192.168.100.146:52802 (TCP socket, session 009000000000000024)
+2026-12-18T18:21:52.732+0800 INFO usage: realm=<appassist.local>, username=<spike>, rp=2, rb=172, sp=2, sb=168 (session 009000000000000024)
+2026-12-18T18:21:52.732+0800 INFO peer usage: realm=<appassist.local>, username=<spike>, rp=0, rb=0, sp=0, sb=0 (session 009000000000000024)
+2026-12-18T18:21:52.732+0800 INFO closed (2nd stage), user <spike> realm <appassist.local> origin <>, local 192.168.100.146:3478, remote 192.168.100.146:52802, reason: TCP connection closed by client (callback) (session 009000000000000024)
+2026-12-18T18:21:52.732+0800 INFO allocation delete: realm=<appassist.local>, username=<spike> (session 009000000000000024)
+2026-12-18T18:21:52.732+0800 DEBUG Global turn allocation count decremented, now 0

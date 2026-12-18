@@ -35,7 +35,7 @@
    Compiling num_enum v0.7.6
    Compiling ndk-sys v0.6.0+11769913
    Compiling ndk v0.9.0
-   Compiling native v0.1.0 (/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native)
+   Compiling native v0.1.0 ($HOME/orca/workspaces/appassist/porgy/spike/native)
 warning: unused variable: `cfg`
   --> src/lib.rs:38:28
    |
@@ -76,7 +76,7 @@ warning: `native` (lib) generated 2 warnings (run `cargo fix --lib -p native` to
    Compiling flate2 v1.1.11
    Compiling ndk v0.9.0
    Compiling png v0.18.1
-   Compiling native v0.1.0 (/Users/chrischeng/orca/workspaces/appassist/porgy/spike/native)
+   Compiling native v0.1.0 ($HOME/orca/workspaces/appassist/porgy/spike/native)
 warning: unused variable: `cfg`
   --> src/lib.rs:38:28
    |
