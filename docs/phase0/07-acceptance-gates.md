@@ -1,6 +1,6 @@
 # 07 Revised acceptance gates (proposal)
 
-Replaces the exit-gate column of `spec/PLAN.md` and tightens A01 to A09. Every threshold is [P] until the owner accepts it (D7); after acceptance, gates are frozen per release and changed only by a versioned plan update. Measurement rules are in [05](05-benchmark-methodology.md). "Reference devices" are the devices named under D5.
+Replaces the exit-gate column of `spec/PLAN.md` and tightens A01 to A09. The owner accepted these gates as drafts on 2026-12-18 (D7); thresholds are frozen only after the spike, from measured baselines, and then changed only by a versioned plan update. The reduced-MVP form of the gates is in `spec/PLAN.md` v0.2.0. Measurement rules are in [05](05-benchmark-methodology.md). "Reference devices" are the devices named under D5.
 
 A gate passes only with a linked artefact: CI run, test report or benchmark CSV. Nothing is "passed" by inspection of code.
 
@@ -53,7 +53,7 @@ A gate passes only with a linked artefact: CI run, test report or benchmark CSV.
 | G4.1 | **Host safety** on each reference device: idle incremental CPU <1 percentage point; idle PSS delta <15 MiB; active-session jank increase ≤2 percentage points on `static_form`; CPU, battery and thermal reported for 30-min active and idle runs (reported, not gated, until a baseline exists) |
 | G4.2 | **Soak**: 100 sessions; PSS after session 100 within +2 MiB of after session 10; no crashes |
 | G4.3 | Glass-to-glass p95 <350 ms on N1, Method 1 |
-| G4.4 | **Security review**: internal STRIDE re-review of [04](04-threat-model.md) against the code, plus scanners; no open findings rated Critical or High (CVSS v3.1 or v4.0); an external audit is recommended before any production pilot with real customer data (D3) |
+| G4.4 | **Security review**: internal STRIDE re-review of [04](04-threat-model.md) against the code, plus scanners; no open findings rated Critical or High (CVSS v3.1 or v4.0); an external audit is required before any production pilot with real customer data (D3, accepted) |
 | G4.5 | **SDK**: sample app builds from the README; init, start, stop, mask, dispose documented; no host DB or POS imports (dependency check); licence notices and SBOM generated; pinned toolchains and lockfiles; Rust server build reproducible across two clean builds |
 | G4.6 | **Integration time**: 3 engineers new to AppAssist reach a first masked frame in a median of ≤10 min, excluding server deployment |
 | G4.7 | **Usability and accessibility**: operator identity and scope visible before approval; stop reachable in one tap from every screen; console passes WCAG 2.2 AA automated checks plus a manual keyboard-only pass; SDK UI passes Android Accessibility Scanner with no errors |
