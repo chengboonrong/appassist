@@ -15,7 +15,7 @@ Input: `spec/` v0.1.0 (HANDOFF, PRD, ARCHITECTURE, PLAN).
 | [06-adrs.md](06-adrs.md) | ADR-001 to ADR-008, all status Proposed |
 | [07-acceptance-gates.md](07-acceptance-gates.md) | Revised, testable acceptance gates |
 | [08-plan-v0.2.0.md](08-plan-v0.2.0.md) | Updated versioned plan with milestones and effort ranges |
-| [09-open-decisions.md](09-open-decisions.md) | Decisions for the owner, each with a recommendation |
+| [09-open-decisions.md](09-open-decisions.md) | Decisions for the owner, each with a recommendation; all accepted 2026-12-18 |
 
 ## Evidence labels
 

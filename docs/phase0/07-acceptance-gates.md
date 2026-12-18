@@ -1,6 +1,6 @@
 # 07 Revised acceptance gates (proposal)
 
-Replaces the exit-gate column of `spec/PLAN.md` and tightens A01 to A09. Every threshold is [P] until the owner accepts it (D7); after acceptance, gates are frozen per release and changed only by a versioned plan update. Measurement rules are in [05](05-benchmark-methodology.md). "Reference devices" are the devices named under D5.
+Replaces the exit-gate column of `spec/PLAN.md` and tightens A01 to A09. The owner accepted these gates as drafts on 2026-12-18 (D7); thresholds are frozen only after the spike, from measured baselines, and then changed only by a versioned plan update. The reduced-MVP form of the gates is in `spec/PLAN.md` v0.2.0. Measurement rules are in [05](05-benchmark-methodology.md). "Reference devices" are the devices named under D5.
 
 A gate passes only with a linked artefact: CI run, test report or benchmark CSV. Nothing is "passed" by inspection of code.
 

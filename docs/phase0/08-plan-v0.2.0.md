@@ -1,6 +1,6 @@
 # 08 Implementation plan v0.2.0 (proposal)
 
-Supersedes `spec/PLAN.md` v0.1.0 once the owner approves it. Changes from v0.1.0: Phase 0 split into research (done in this package) and an authorised spike; mask-by-default added; fault isolation, reconnect grace and audit integrity added; effort re-estimated; scope options added. Estimates are for **one experienced engineer** at full time, in working weeks, and are [I] judgement, not measured velocity.
+Owner accepted the reduced MVP on 2026-12-18 (D10); it is carried into `spec/PLAN.md` v0.2.0, which supersedes v0.1.0. Changes from v0.1.0: Phase 0 split into research (done in this package) and an authorised spike; mask-by-default added; fault isolation, reconnect grace and audit integrity added; effort re-estimated; scope options added. Estimates are for **one experienced engineer** at full time, in working weeks, and are [I] judgement, not measured velocity.
 
 ## Why the estimate changed
 
